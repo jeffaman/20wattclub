@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><defs><radialGradient id="gl"><stop offset="0" stop-color="#FFC56E" stop-opacity=".75"/><stop offset="1" stop-color="#FFC56E" stop-opacity="0"/></radialGradient><filter id="gr"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .23  0 0 0 0 .18  0 0 0 0 .15  0 0 0 .18 0"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs>
+<rect width="800" height="600" fill="#C9773C"/><circle cx="400" cy="330" r="230" fill="#E0954F"/>
+<path d="M290 300 h220 v120 a80 80 0 0 1 -80 80 h-60 a80 80 0 0 1 -80 -80z" fill="#F4EFE6" stroke="#3A2E26" stroke-width="6"/>
+<path d="M510 330 q60 0 60 45 t-60 45" fill="none" stroke="#3A2E26" stroke-width="6"/>
+<ellipse cx="400" cy="300" rx="110" ry="16" fill="#3A2E26"/>
+<path d="M360 260 q-30 -40 0 -80 t0 -80 M410 260 q-30 -40 0 -80 t0 -80 M460 260 q-30 -40 0 -80 t0 -80" fill="none" stroke="#F4EFE6" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+<rect x="210" y="500" width="380" height="14" rx="7" fill="#3A2E26"/>
+<rect width="800" height="600" filter="url(#gr)" fill="#000"/></svg>

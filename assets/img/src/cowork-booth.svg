@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><defs><radialGradient id="gl"><stop offset="0" stop-color="#FFC56E" stop-opacity=".75"/><stop offset="1" stop-color="#FFC56E" stop-opacity="0"/></radialGradient><filter id="gr"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .23  0 0 0 0 .18  0 0 0 0 .15  0 0 0 .18 0"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs>
+<rect width="800" height="600" fill="#3A2E26"/><rect y="460" width="800" height="140" fill="#2A211B"/>
+<rect x="250" y="80" width="300" height="420" rx="10" fill="#4F7A8A"/><rect x="280" y="110" width="240" height="300" rx="6" fill="#F4EFE6" opacity=".9"/>
+<g><line x1="400" y1="0" x2="400" y2="120" stroke="#3A2E26" stroke-width="3"/><circle cx="400" cy="146" r="60" fill="url(#gl)"/><rect x="392" y="120" width="16" height="14" rx="2" fill="#3A2E26"/><circle cx="400" cy="146" r="14" fill="#FFE0A6" stroke="#C9773C" stroke-width="2"/></g>
+<rect x="330" y="300" width="140" height="10" rx="3" fill="#C9773C"/><path d="M360 300 l12 -34 h52 l-12 34z" fill="#3A2E26"/>
+<text x="400" y="460" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="20" letter-spacing="6" fill="#F4EFE6">QUIET · 1</text>
+<path d="M90 600 V380 h90 V600" fill="#C9773C" opacity=".85"/><path d="M620 600 V380 h90 V600" fill="#C9773C" opacity=".85"/>
+<rect width="800" height="600" filter="url(#gr)" fill="#000"/></svg>

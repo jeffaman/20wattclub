@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nightclub | The 20 Watt Club</title>
+  <meta name="description" content="A small, loud rock club in the back room of the 20 Watt Club HQ. Upcoming shows, flyers and booking.">
+  <meta property="og:title" content="Nightclub | The 20 Watt Club">
+  <meta property="og:description" content="A small, loud rock club in the back room of the 20 Watt Club HQ. Upcoming shows, flyers and booking.">
+  <meta property="og:image" content="https://20wattclub.com/assets/og-image.png">
+  <meta property="og:url" content="https://20wattclub.com/nightclub.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1C1714">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/favicon-180.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+  <!-- Tailwind (Play CDN, no build step). Brand tokens live in the @theme block below. -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-paper: #F4EFE6;
+      --color-sand: #EDE3D1;
+      --color-tan: #D8C3A5;
+      --color-ember: #C9773C;
+      --color-glow: #E0954F;
+      --color-ink: #3A2E26;
+      --color-night: #1C1714;
+      --color-volt: #4F7A8A;
+      --font-display: "Instrument Serif", Georgia, serif;
+      --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+      --font-club: "Anton", Impact, sans-serif;
+    }
+  </style>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="nightclub" class="font-sans bg-paper text-ink">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 bg-night text-paper px-4 py-2 rounded">Skip to content</a>
+<header class="sticky top-0 z-40 bg-paper/90 backdrop-blur border-b border-ink/10">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 h-16 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2.5 group" aria-label="The 20 Watt Club, home">
+      <img src="assets/logo/logo-mark.png" alt="" class="h-11 w-auto -mt-3 flicker" width="40" height="60">
+      <span class="leading-none">
+        <span class="block font-mono text-[10px] tracking-[.3em] text-ember">THE</span>
+        <span class="block font-display text-2xl">20 Watt Club</span>
+      </span>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-[15px]" aria-label="Main">
+          <a data-nav="home" href="index.html" class="link-u hover:text-ember transition-colors">Home</a>
+          <a data-nav="manifest" href="manifest.html" class="link-u hover:text-ember transition-colors">Manifest</a>
+          <a data-nav="cowork" href="cowork.html" class="link-u hover:text-ember transition-colors">Cowork HQ</a>
+          <a data-nav="nightclub" href="nightclub.html" class="link-u hover:text-ember transition-colors">Nightclub</a>
+          <a data-nav="about" href="about.html" class="link-u hover:text-ember transition-colors">About</a>
+          <a data-nav="links" href="links.html" class="link-u hover:text-ember transition-colors">Links</a>
+    </nav>
+    <button type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-2 -mr-2" aria-label="Menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    </button>
+  </div>
+  <div id="mobile-menu" data-nav-menu class="hidden md:hidden border-t border-ink/10 bg-paper">
+    <nav class="px-4 pb-4 text-lg" aria-label="Mobile">
+        <a data-nav="home" href="index.html" class="block py-3 border-b border-ink/10">Home</a>
+        <a data-nav="manifest" href="manifest.html" class="block py-3 border-b border-ink/10">Manifest</a>
+        <a data-nav="cowork" href="cowork.html" class="block py-3 border-b border-ink/10">Cowork HQ</a>
+        <a data-nav="nightclub" href="nightclub.html" class="block py-3 border-b border-ink/10">Nightclub</a>
+        <a data-nav="about" href="about.html" class="block py-3 border-b border-ink/10">About</a>
+        <a data-nav="links" href="links.html" class="block py-3 border-b border-ink/10">Links</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="grit overflow-hidden">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 py-16 md:py-24 grid md:grid-cols-[1.2fr_1fr] gap-10 items-center">
+    <div class="relative">
+      <p class="font-mono text-xs tracking-[.3em] uppercase text-ink/80">The Nightclub &middot; Thu to Sat</p>
+      <h1 class="mt-4 font-club uppercase text-7xl sm:text-8xl md:text-9xl leading-[.88] tracking-wide">Loud<br>after<br><span class="text-ember">dark.</span></h1>
+      <p class="mt-6 max-w-md text-lg text-ink/85">When the laptops close, the back room at HQ becomes a small, sweaty rock club. Local bands, touring oddballs, cheap beer and a PA that's a little too good for the room.</p>
+      <p class="mt-4 max-w-md text-ink/75">Our tip of the hat goes to Athens' legendary <a class="underline decoration-ember underline-offset-4" href="https://www.40watt.com" rel="noopener">40 Watt Club</a>. Half the wattage, all the feedback.</p>
+      <div class="mt-8 stamp font-mono text-xs tracking-[.2em] text-ink uppercase">Earplugs at the bar &middot; free</div>
+    </div>
+    <div class="relative h-[26rem] md:h-[32rem]">
+      <img src="assets/img/flyer-1.jpg" alt="" class="flyer absolute left-0 top-6 w-[58%] rotate-[-7deg]" width="600" height="800">
+      <img src="assets/img/flyer-2.jpg" alt="" class="flyer absolute right-0 top-0 w-[55%] rotate-[5deg]" width="600" height="800">
+      <img src="assets/img/flyer-5.jpg" alt="" class="flyer absolute left-[22%] bottom-0 w-[55%] rotate-[-1deg]" width="600" height="800">
+      <span class="tape top-2 left-[18%] rotate-[-14deg] z-10"></span>
+      <span class="tape top-0 right-[14%] rotate-[10deg] z-10"></span>
+    </div>
+  </div>
+</section>
+
+<section id="shows" class="bg-night text-paper torn-top torn-bottom py-20 md:py-24 scroll-mt-16">
+  <div class="mx-auto max-w-5xl px-4 sm:px-6">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <h2 class="font-club uppercase text-5xl md:text-6xl tracking-wide glow-text flicker">On the bill</h2>
+      <p class="font-mono text-xs tracking-widest uppercase text-paper/60">Doors 8pm unless noted &middot; placeholder lineup</p>
+    </div>
+    <ul class="mt-10 border-b border-paper/15">
+      <li class="grid grid-cols-[4.5rem_1fr] sm:grid-cols-[6rem_1fr_auto] gap-4 items-center py-5 border-t border-paper/15">
+        <p class="font-mono uppercase leading-tight"><span class="block text-xs text-glow tracking-widest">Fri</span><span class="block text-lg">Dec 12</span></p>
+        <div>
+          <p class="font-club uppercase text-2xl md:text-3xl tracking-wide">The Synapse Fires</p>
+          <p class="text-paper/65">w/ Low Voltage Saints</p>
+        </div>
+        <div class="col-start-2 sm:col-start-auto flex items-center gap-4">
+          <span class="font-mono text-sm text-paper/70">$12 &middot; 21+</span>
+          <a href="#" class="border border-glow text-glow px-4 py-2 rounded-full text-sm hover:bg-glow hover:text-night transition" aria-label="Tickets for The Synapse Fires (coming soon)">Tickets</a>
+        </div>
+      </li>
+      <li class="grid grid-cols-[4.5rem_1fr] sm:grid-cols-[6rem_1fr_auto] gap-4 items-center py-5 border-t border-paper/15">
+        <p class="font-mono uppercase leading-tight"><span class="block text-xs text-glow tracking-widest">Sat</span><span class="block text-lg">Dec 13</span></p>
+        <div>
+          <p class="font-club uppercase text-2xl md:text-3xl tracking-wide">Glial Static</p>
+          <p class="text-paper/65">+ Myelin Dogs</p>
+        </div>
+        <div class="col-start-2 sm:col-start-auto flex items-center gap-4">
+          <span class="font-mono text-sm text-paper/70">$10 &middot; 21+</span>
+          <a href="#" class="border border-glow text-glow px-4 py-2 rounded-full text-sm hover:bg-glow hover:text-night transition" aria-label="Tickets for Glial Static (coming soon)">Tickets</a>
+        </div>
+      </li>
+      <li class="grid grid-cols-[4.5rem_1fr] sm:grid-cols-[6rem_1fr_auto] gap-4 items-center py-5 border-t border-paper/15">
+        <p class="font-mono uppercase leading-tight"><span class="block text-xs text-glow tracking-widest">Thu</span><span class="block text-lg">Dec 18</span></p>
+        <div>
+          <p class="font-club uppercase text-2xl md:text-3xl tracking-wide">Cortex &amp; the Wires</p>
+          <p class="text-paper/65">Record release show</p>
+        </div>
+        <div class="col-start-2 sm:col-start-auto flex items-center gap-4">
+          <span class="font-mono text-sm text-paper/70">$15 &middot; 21+</span>
+          <a href="#" class="border border-glow text-glow px-4 py-2 rounded-full text-sm hover:bg-glow hover:text-night transition" aria-label="Tickets for Cortex &amp; the Wires (coming soon)">Tickets</a>
+        </div>
+      </li>
+      <li class="grid grid-cols-[4.5rem_1fr] sm:grid-cols-[6rem_1fr_auto] gap-4 items-center py-5 border-t border-paper/15">
+        <p class="font-mono uppercase leading-tight"><span class="block text-xs text-glow tracking-widest">Sun</span><span class="block text-lg">Dec 21</span></p>
+        <div>
+          <p class="font-club uppercase text-2xl md:text-3xl tracking-wide">Low Voltage Saints</p>
+          <p class="text-paper/65">All-ages matinee, 3pm</p>
+        </div>
+        <div class="col-start-2 sm:col-start-auto flex items-center gap-4">
+          <span class="font-mono text-sm text-paper/70">$8 &middot; All ages</span>
+          <a href="#" class="border border-glow text-glow px-4 py-2 rounded-full text-sm hover:bg-glow hover:text-night transition" aria-label="Tickets for Low Voltage Saints (coming soon)">Tickets</a>
+        </div>
+      </li>
+      <li class="grid grid-cols-[4.5rem_1fr] sm:grid-cols-[6rem_1fr_auto] gap-4 items-center py-5 border-t border-paper/15">
+        <p class="font-mono uppercase leading-tight"><span class="block text-xs text-glow tracking-widest">Fri</span><span class="block text-lg">Jan 09</span></p>
+        <div>
+          <p class="font-club uppercase text-2xl md:text-3xl tracking-wide">Myelin Dogs</p>
+          <p class="text-paper/65">w/ The Dendrites</p>
+        </div>
+        <div class="col-start-2 sm:col-start-auto flex items-center gap-4">
+          <span class="font-mono text-sm text-paper/70">$12 &middot; 21+</span>
+          <a href="#" class="border border-glow text-glow px-4 py-2 rounded-full text-sm hover:bg-glow hover:text-night transition" aria-label="Tickets for Myelin Dogs (coming soon)">Tickets</a>
+        </div>
+      </li>
+      <li class="grid grid-cols-[4.5rem_1fr] sm:grid-cols-[6rem_1fr_auto] gap-4 items-center py-5 border-t border-paper/15">
+        <p class="font-mono uppercase leading-tight"><span class="block text-xs text-glow tracking-widest">Wed</span><span class="block text-lg">Jan 14</span></p>
+        <div>
+          <p class="font-club uppercase text-2xl md:text-3xl tracking-wide">Open Circuit</p>
+          <p class="text-paper/65">Local band night, sign-up at the door</p>
+        </div>
+        <div class="col-start-2 sm:col-start-auto flex items-center gap-4">
+          <span class="font-mono text-sm text-paper/70">Free &middot; 21+</span>
+          <a href="#" class="border border-glow text-glow px-4 py-2 rounded-full text-sm hover:bg-glow hover:text-night transition" aria-label="Tickets for Open Circuit (coming soon)">Tickets</a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="grain py-24">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <p class="font-mono text-xs tracking-[.3em] uppercase text-ember">The flyer wall</p>
+    <h2 class="mt-3 font-club uppercase text-4xl md:text-5xl tracking-wide">Photocopied with love</h2>
+    <div class="mt-12 grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-12">
+      <figure class="relative">
+        <span class="tape -top-3 left-1/2 -translate-x-1/2 rotate-[-2deg] z-10"></span>
+        <img src="assets/img/flyer-1.jpg" alt="Gig flyer 1" class="flyer w-full aspect-[3/4] object-cover" style="transform: rotate(-2deg)" loading="lazy" width="600" height="800">
+      </figure>
+      <figure class="relative">
+        <span class="tape -top-3 left-1/2 -translate-x-1/2 rotate-[1.5deg] z-10"></span>
+        <img src="assets/img/flyer-2.jpg" alt="Gig flyer 2" class="flyer w-full aspect-[3/4] object-cover" style="transform: rotate(1.5deg)" loading="lazy" width="600" height="800">
+      </figure>
+      <figure class="relative">
+        <span class="tape -top-3 left-1/2 -translate-x-1/2 rotate-[-1deg] z-10"></span>
+        <img src="assets/img/flyer-3.jpg" alt="Gig flyer 3" class="flyer w-full aspect-[3/4] object-cover" style="transform: rotate(-1deg)" loading="lazy" width="600" height="800">
+      </figure>
+      <figure class="relative">
+        <span class="tape -top-3 left-1/2 -translate-x-1/2 rotate-[2deg] z-10"></span>
+        <img src="assets/img/flyer-4.jpg" alt="Gig flyer 4" class="flyer w-full aspect-[3/4] object-cover" style="transform: rotate(2deg)" loading="lazy" width="600" height="800">
+      </figure>
+      <figure class="relative">
+        <span class="tape -top-3 left-1/2 -translate-x-1/2 rotate-[-1.5deg] z-10"></span>
+        <img src="assets/img/flyer-5.jpg" alt="Gig flyer 5" class="flyer w-full aspect-[3/4] object-cover" style="transform: rotate(-1.5deg)" loading="lazy" width="600" height="800">
+      </figure>
+      <figure class="relative">
+        <span class="tape -top-3 left-1/2 -translate-x-1/2 rotate-[1deg] z-10"></span>
+        <img src="assets/img/flyer-6.jpg" alt="Gig flyer 6" class="flyer w-full aspect-[3/4] object-cover" style="transform: rotate(1deg)" loading="lazy" width="600" height="800">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="bg-tan/60 torn-top py-20 md:py-24">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 grid md:grid-cols-2 gap-12">
+    <div>
+      <p class="font-mono text-xs tracking-[.3em] uppercase text-ember">Play here</p>
+      <h2 class="mt-3 font-club uppercase text-4xl md:text-5xl tracking-wide">Got a band? Plug in.</h2>
+      <p class="mt-4 text-lg text-ink/80 max-w-md">We book original rock, punk, indie, post-everything and the occasional brave folk act. Local first, touring always welcome. Send a link, a sentence about you, and the dates you're free.</p>
+      <a href="about.html#contact" class="mt-8 inline-flex bg-ink text-paper px-5 py-3 rounded-full hover:bg-night transition">Booking inquiries &rarr;</a>
+    </div>
+    <div class="bg-paper rounded-2xl p-7 border border-ink/15">
+      <p class="font-mono text-xs tracking-[.25em] uppercase text-ember">Room specs (planned)</p>
+      <dl class="mt-5 grid grid-cols-[auto_1fr] gap-x-6 gap-y-3 text-[15px]">
+        <dt class="font-medium">Capacity</dt><dd>~220 standing</dd>
+        <dt class="font-medium">Stage</dt><dd>16 x 12 ft, 2 ft riser</dd>
+        <dt class="font-medium">PA</dt><dd>Small, loud, honest. House engineer included.</dd>
+        <dt class="font-medium">Backline</dt><dd>Drum shell kit, bass rig, two guitar amps</dd>
+        <dt class="font-medium">Green room</dt><dd>Yes, and it's actually green</dd>
+        <dt class="font-medium">Ages</dt><dd>21+ most nights, all-ages Sunday matinees</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="bg-night text-tan">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 py-14 grid gap-10 md:grid-cols-[1.3fr_1fr_1fr]">
+    <div>
+      <img src="assets/logo/logo-lockup-dark.png" alt="The 20 Watt Club" class="h-20 w-auto" width="217" height="100">
+      <p class="mt-4 max-w-sm text-sm text-tan/80">A loose organization for the human mind, with a headquarters that works by day and plays loud by night.</p>
+    </div>
+    <div class="text-sm">
+      <p class="font-mono text-xs tracking-[.25em] text-glow mb-3">VISIT</p>
+      <p>HQ location: exploring options</p>
+      <p class="text-tan/70">Cowork: Mon to Fri, 8am to 6pm</p>
+      <p class="text-tan/70">Club: Thu to Sat, doors 8pm</p>
+    </div>
+    <div class="text-sm">
+      <p class="font-mono text-xs tracking-[.25em] text-glow mb-3">PAGES</p>
+      <p class="flex flex-wrap gap-x-4 gap-y-1.5"><a href="index.html" class="link-u">Home</a> <a href="manifest.html" class="link-u">Manifest</a> <a href="cowork.html" class="link-u">Cowork HQ</a> <a href="nightclub.html" class="link-u">Nightclub</a> <a href="about.html" class="link-u">About</a> <a href="links.html" class="link-u">Links</a></p>
+      <p class="mt-4 flex gap-4"><a class="link-u" href="https://instagram.com/20wattclub" rel="noopener">Instagram</a><a class="link-u" href="https://x.com/20wattclub" rel="noopener">X</a></p>
+    </div>
+  </div>
+  <div class="border-t border-tan/15">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 py-5 flex flex-col sm:flex-row gap-2 justify-between text-xs font-mono text-tan/60">
+      <p>&copy; <span data-year>2026</span> The 20 Watt Club &middot; 20wattclub.com</p>
+      <p>Running on roughly 20 watts.</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
