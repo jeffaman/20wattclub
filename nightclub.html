@@ -30,6 +30,8 @@
       --color-ink: #3A2E26;
       --color-night: #1C1714;
       --color-volt: #4F7A8A;
+      --color-rust: #8F4C1E;      /* ember, darkened for text and buttons on light backgrounds */
+      --color-deepvolt: #3A6070;  /* volt, darkened for text and buttons on light backgrounds */
       --font-display: "Instrument Serif", Georgia, serif;
       --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
       --font-mono: "IBM Plex Mono", ui-monospace, monospace;
@@ -45,17 +47,17 @@
     <a href="index.html" class="flex items-center gap-2.5 group" aria-label="The 20 Watt Club, home">
       <img src="assets/logo/logo-mark.png" alt="" class="h-11 w-auto -mt-3 flicker" width="40" height="60">
       <span class="leading-none">
-        <span class="block font-mono text-[10px] tracking-[.3em] text-ember">THE</span>
+        <span class="block font-mono text-[10px] tracking-[.3em] text-rust">THE</span>
         <span class="block font-display text-2xl">20 Watt Club</span>
       </span>
     </a>
     <nav class="hidden md:flex items-center gap-7 text-[15px]" aria-label="Main">
-          <a data-nav="home" href="index.html" class="link-u hover:text-ember transition-colors">Home</a>
-          <a data-nav="manifest" href="manifest.html" class="link-u hover:text-ember transition-colors">Manifest</a>
-          <a data-nav="cowork" href="cowork.html" class="link-u hover:text-ember transition-colors">Cowork HQ</a>
-          <a data-nav="nightclub" href="nightclub.html" class="link-u hover:text-ember transition-colors">Nightclub</a>
-          <a data-nav="about" href="about.html" class="link-u hover:text-ember transition-colors">About</a>
-          <a data-nav="links" href="links.html" class="link-u hover:text-ember transition-colors">Links</a>
+          <a data-nav="home" href="index.html" class="link-u hover:text-rust transition-colors">Home</a>
+          <a data-nav="manifest" href="manifest.html" class="link-u hover:text-rust transition-colors">Manifest</a>
+          <a data-nav="cowork" href="cowork.html" class="link-u hover:text-rust transition-colors">Cowork HQ</a>
+          <a data-nav="nightclub" href="nightclub.html" class="link-u hover:text-rust transition-colors">Nightclub</a>
+          <a data-nav="about" href="about.html" class="link-u hover:text-rust transition-colors">About</a>
+          <a data-nav="links" href="links.html" class="link-u hover:text-rust transition-colors">Links</a>
     </nav>
     <button type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-2 -mr-2" aria-label="Menu">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
@@ -78,9 +80,9 @@
   <div class="mx-auto max-w-6xl px-4 sm:px-6 py-16 md:py-24 grid md:grid-cols-[1.2fr_1fr] gap-10 items-center">
     <div class="relative">
       <p class="font-mono text-xs tracking-[.3em] uppercase text-ink/80">The Nightclub &middot; Thu to Sat</p>
-      <h1 class="mt-4 font-club uppercase text-7xl sm:text-8xl md:text-9xl leading-[.88] tracking-wide">Loud<br>after<br><span class="text-ember">dark.</span></h1>
+      <h1 class="mt-4 font-club uppercase text-7xl sm:text-8xl md:text-9xl leading-[.88] tracking-wide">Loud<br>after<br><span class="text-rust">dark.</span></h1>
       <p class="mt-6 max-w-md text-lg text-ink/85">When the laptops close, the back room at HQ becomes a small, sweaty rock club. Local bands, touring oddballs, cheap beer and a PA that's a little too good for the room.</p>
-      <p class="mt-4 max-w-md text-ink/75">Our tip of the hat goes to Athens' legendary <a class="underline decoration-ember underline-offset-4" href="https://www.40watt.com" rel="noopener">40 Watt Club</a>. Half the wattage, all the feedback.</p>
+      <p class="mt-4 max-w-md text-ink/75">Our tip of the hat goes to Athens' legendary <a class="underline decoration-rust underline-offset-4" href="https://www.40watt.com" rel="noopener">40 Watt Club</a>. Half the wattage, all the feedback.</p>
       <div class="mt-8 stamp font-mono text-xs tracking-[.2em] text-ink uppercase">Earplugs at the bar &middot; free</div>
     </div>
     <div class="relative h-[26rem] md:h-[32rem]">
@@ -172,7 +174,7 @@
 
 <section class="grain py-24">
   <div class="mx-auto max-w-6xl px-4 sm:px-6">
-    <p class="font-mono text-xs tracking-[.3em] uppercase text-ember">The flyer wall</p>
+    <p class="font-mono text-xs tracking-[.3em] uppercase text-rust">The flyer wall</p>
     <h2 class="mt-3 font-club uppercase text-4xl md:text-5xl tracking-wide">Photocopied with love</h2>
     <div class="mt-12 grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-12">
       <figure class="relative">
@@ -206,13 +208,13 @@
 <section class="bg-tan/60 torn-top py-20 md:py-24">
   <div class="mx-auto max-w-6xl px-4 sm:px-6 grid md:grid-cols-2 gap-12">
     <div>
-      <p class="font-mono text-xs tracking-[.3em] uppercase text-ember">Play here</p>
+      <p class="font-mono text-xs tracking-[.3em] uppercase text-rust">Play here</p>
       <h2 class="mt-3 font-club uppercase text-4xl md:text-5xl tracking-wide">Got a band? Plug in.</h2>
       <p class="mt-4 text-lg text-ink/80 max-w-md">We book original rock, punk, indie, post-everything and the occasional brave folk act. Local first, touring always welcome. Send a link, a sentence about you, and the dates you're free.</p>
       <a href="about.html#contact" class="mt-8 inline-flex bg-ink text-paper px-5 py-3 rounded-full hover:bg-night transition">Booking inquiries &rarr;</a>
     </div>
     <div class="bg-paper rounded-2xl p-7 border border-ink/15">
-      <p class="font-mono text-xs tracking-[.25em] uppercase text-ember">Room specs (planned)</p>
+      <p class="font-mono text-xs tracking-[.25em] uppercase text-rust">Room specs (planned)</p>
       <dl class="mt-5 grid grid-cols-[auto_1fr] gap-x-6 gap-y-3 text-[15px]">
         <dt class="font-medium">Capacity</dt><dd>~220 standing</dd>
         <dt class="font-medium">Stage</dt><dd>16 x 12 ft, 2 ft riser</dd>

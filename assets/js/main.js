@@ -15,9 +15,22 @@
   document.querySelectorAll('[data-nav]').forEach(function (a) {
     if (a.getAttribute('data-nav') === page) {
       a.setAttribute('aria-current', 'page');
-      a.classList.add('text-ember');
+      a.classList.add('text-rust');
     }
   });
+
+  // Ticker pause/play (WCAG 2.2.2)
+  var ticker = document.querySelector('[data-ticker]');
+  var tbtn = ticker && ticker.querySelector('[data-ticker-toggle]');
+  if (tbtn) {
+    tbtn.addEventListener('click', function () {
+      var paused = ticker.classList.toggle('is-paused');
+      tbtn.setAttribute('aria-pressed', String(paused));
+      tbtn.setAttribute('aria-label', paused ? 'Play scrolling banner' : 'Pause scrolling banner');
+      tbtn.querySelector('[data-icon-pause]').classList.toggle('hidden', paused);
+      tbtn.querySelector('[data-icon-play]').classList.toggle('hidden', !paused);
+    });
+  }
 
   // Footer year
   document.querySelectorAll('[data-year]').forEach(function (el) {

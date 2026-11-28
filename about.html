@@ -30,6 +30,8 @@
       --color-ink: #3A2E26;
       --color-night: #1C1714;
       --color-volt: #4F7A8A;
+      --color-rust: #8F4C1E;      /* ember, darkened for text and buttons on light backgrounds */
+      --color-deepvolt: #3A6070;  /* volt, darkened for text and buttons on light backgrounds */
       --font-display: "Instrument Serif", Georgia, serif;
       --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
       --font-mono: "IBM Plex Mono", ui-monospace, monospace;
@@ -45,17 +47,17 @@
     <a href="index.html" class="flex items-center gap-2.5 group" aria-label="The 20 Watt Club, home">
       <img src="assets/logo/logo-mark.png" alt="" class="h-11 w-auto -mt-3 flicker" width="40" height="60">
       <span class="leading-none">
-        <span class="block font-mono text-[10px] tracking-[.3em] text-ember">THE</span>
+        <span class="block font-mono text-[10px] tracking-[.3em] text-rust">THE</span>
         <span class="block font-display text-2xl">20 Watt Club</span>
       </span>
     </a>
     <nav class="hidden md:flex items-center gap-7 text-[15px]" aria-label="Main">
-          <a data-nav="home" href="index.html" class="link-u hover:text-ember transition-colors">Home</a>
-          <a data-nav="manifest" href="manifest.html" class="link-u hover:text-ember transition-colors">Manifest</a>
-          <a data-nav="cowork" href="cowork.html" class="link-u hover:text-ember transition-colors">Cowork HQ</a>
-          <a data-nav="nightclub" href="nightclub.html" class="link-u hover:text-ember transition-colors">Nightclub</a>
-          <a data-nav="about" href="about.html" class="link-u hover:text-ember transition-colors">About</a>
-          <a data-nav="links" href="links.html" class="link-u hover:text-ember transition-colors">Links</a>
+          <a data-nav="home" href="index.html" class="link-u hover:text-rust transition-colors">Home</a>
+          <a data-nav="manifest" href="manifest.html" class="link-u hover:text-rust transition-colors">Manifest</a>
+          <a data-nav="cowork" href="cowork.html" class="link-u hover:text-rust transition-colors">Cowork HQ</a>
+          <a data-nav="nightclub" href="nightclub.html" class="link-u hover:text-rust transition-colors">Nightclub</a>
+          <a data-nav="about" href="about.html" class="link-u hover:text-rust transition-colors">About</a>
+          <a data-nav="links" href="links.html" class="link-u hover:text-rust transition-colors">Links</a>
     </nav>
     <button type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-2 -mr-2" aria-label="Menu">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
@@ -77,8 +79,8 @@
 <section class="grain">
   <div class="mx-auto max-w-6xl px-4 sm:px-6 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
     <div>
-      <p class="font-mono text-xs tracking-[.3em] uppercase text-ember">About the club</p>
-      <h1 class="mt-5 font-display text-6xl md:text-7xl leading-[.95] tracking-tight">A club for the <em class="text-ember">organic mind.</em></h1>
+      <p class="font-mono text-xs tracking-[.3em] uppercase text-rust">About the club</p>
+      <h1 class="mt-5 font-display text-6xl md:text-7xl leading-[.95] tracking-tight">A club for the <em class="text-rust">organic mind.</em></h1>
       <p class="mt-6 text-lg text-ink/80">The 20 Watt Club started with a single, slightly ridiculous fact: the human brain, the most complex thing we know of, runs on about the same power as a dim lightbulb. It seemed like something worth gathering around.</p>
       <p class="mt-4 text-lg text-ink/80">So we're building a home for it. The Club is a loose organization of curious people who host talks, reading circles and long dinners about how minds work. Its headquarters doubles as a coworking space by day and a small rock club by night, because good thinking needs both quiet focus and very loud guitars.</p>
     </div>
@@ -88,22 +90,22 @@
 
 <section class="py-20 border-t border-ink/10">
   <div class="mx-auto max-w-6xl px-4 sm:px-6">
-    <p class="font-mono text-xs tracking-[.3em] uppercase text-ember">The people</p>
+    <p class="font-mono text-xs tracking-[.3em] uppercase text-rust">The people</p>
     <h2 class="mt-3 font-display text-4xl md:text-5xl">A few minds, for now.</h2>
     <div class="mt-12 grid sm:grid-cols-3 gap-8">
       <div>
         <div class="aspect-square rounded-2xl bg-ember grain flex items-center justify-center overflow-hidden">
           <img src="assets/logo/logo-mark-dark.png" alt="" class="h-3/4 w-auto opacity-90 -mt-8" width="600" height="900" loading="lazy">
         </div>
-        <p class="mt-4 font-mono text-xs tracking-[.25em] uppercase text-ember">Founder</p>
+        <p class="mt-4 font-mono text-xs tracking-[.25em] uppercase text-rust">Founder</p>
         <h3 class="mt-1 font-display text-2xl">Placeholder Name</h3>
         <p class="text-ink/75">Keeps the lights on and the manifest honest.</p>
       </div>
       <div>
-        <div class="aspect-square rounded-2xl bg-volt grain flex items-center justify-center overflow-hidden">
+        <div class="aspect-square rounded-2xl bg-deepvolt grain flex items-center justify-center overflow-hidden">
           <img src="assets/logo/logo-mark-dark.png" alt="" class="h-3/4 w-auto opacity-90 -mt-8" width="600" height="900" loading="lazy">
         </div>
-        <p class="mt-4 font-mono text-xs tracking-[.25em] uppercase text-ember">HQ Manager</p>
+        <p class="mt-4 font-mono text-xs tracking-[.25em] uppercase text-rust">HQ Manager</p>
         <h3 class="mt-1 font-display text-2xl">Placeholder Name</h3>
         <p class="text-ink/75">Runs the cowork floor, the coffee and the calendar.</p>
       </div>
@@ -111,7 +113,7 @@
         <div class="aspect-square rounded-2xl bg-ink grain flex items-center justify-center overflow-hidden">
           <img src="assets/logo/logo-mark-dark.png" alt="" class="h-3/4 w-auto opacity-90 -mt-8" width="600" height="900" loading="lazy">
         </div>
-        <p class="mt-4 font-mono text-xs tracking-[.25em] uppercase text-ember">Talent Buyer</p>
+        <p class="mt-4 font-mono text-xs tracking-[.25em] uppercase text-rust">Talent Buyer</p>
         <h3 class="mt-1 font-display text-2xl">Placeholder Name</h3>
         <p class="text-ink/75">Books the bands, guards the setlist, owns the earplugs.</p>
       </div>
@@ -122,13 +124,13 @@
 <section id="contact" class="bg-sand/70 grain py-20 md:py-24 scroll-mt-16">
   <div class="mx-auto max-w-6xl px-4 sm:px-6 grid md:grid-cols-[1fr_1.2fr] gap-12">
     <div>
-      <p class="font-mono text-xs tracking-[.3em] uppercase text-ember">Contact</p>
+      <p class="font-mono text-xs tracking-[.3em] uppercase text-rust">Contact</p>
       <h2 class="mt-3 font-display text-4xl md:text-5xl">Say hello.</h2>
       <p class="mt-4 text-lg text-ink/80 max-w-md">Questions about membership, a band that wants to play, a talk you'd like to give, or just a good idea about the brain. We read everything.</p>
       <dl class="mt-8 grid gap-5">
-        <div><dt class="font-mono text-xs tracking-[.25em] uppercase text-ember">Location</dt><dd class="mt-1 text-lg">Exploring options. We'll announce the building here first.</dd></div>
-        <div><dt class="font-mono text-xs tracking-[.25em] uppercase text-ember">Email</dt><dd class="mt-1 text-lg">hello@20wattclub.com <span class="text-ink/50 text-sm">(placeholder)</span></dd></div>
-        <div><dt class="font-mono text-xs tracking-[.25em] uppercase text-ember">Social</dt><dd class="mt-1 text-lg"><a class="link-u" href="https://instagram.com/20wattclub" rel="noopener">Instagram</a> &middot; <a class="link-u" href="https://x.com/20wattclub" rel="noopener">X</a></dd></div>
+        <div><dt class="font-mono text-xs tracking-[.25em] uppercase text-rust">Location</dt><dd class="mt-1 text-lg">Exploring options. We'll announce the building here first.</dd></div>
+        <div><dt class="font-mono text-xs tracking-[.25em] uppercase text-rust">Email</dt><dd class="mt-1 text-lg">hello@20wattclub.com <span class="text-ink/50 text-sm">(placeholder)</span></dd></div>
+        <div><dt class="font-mono text-xs tracking-[.25em] uppercase text-rust">Social</dt><dd class="mt-1 text-lg"><a class="link-u" href="https://instagram.com/20wattclub" rel="noopener">Instagram</a> &middot; <a class="link-u" href="https://x.com/20wattclub" rel="noopener">X</a></dd></div>
       </dl>
     </div>
     <form data-mock="Thanks! This form is a preview and isn't connected yet." class="bg-paper rounded-2xl p-6 md:p-8 border border-ink/15 grid gap-4">
@@ -139,14 +141,14 @@
       <fieldset class="grid gap-2 text-sm">
         <legend class="mb-1.5">This is about</legend>
         <div class="flex flex-wrap gap-2">
-          <label class="cursor-pointer"><input type="radio" name="topic" class="peer sr-only" checked><span class="block px-4 py-2 rounded-full border border-ink/25 peer-checked:bg-ink peer-checked:text-paper">The Club</span></label>
-          <label class="cursor-pointer"><input type="radio" name="topic" class="peer sr-only"><span class="block px-4 py-2 rounded-full border border-ink/25 peer-checked:bg-volt peer-checked:text-paper peer-checked:border-volt">Cowork</span></label>
-          <label class="cursor-pointer"><input type="radio" name="topic" class="peer sr-only"><span class="block px-4 py-2 rounded-full border border-ink/25 peer-checked:bg-ember peer-checked:text-paper peer-checked:border-ember">Booking a show</span></label>
-          <label class="cursor-pointer"><input type="radio" name="topic" class="peer sr-only"><span class="block px-4 py-2 rounded-full border border-ink/25 peer-checked:bg-ink peer-checked:text-paper">Something else</span></label>
+          <label class="cursor-pointer"><input type="radio" name="topic" class="peer sr-only" checked><span class="block px-4 py-2 rounded-full border border-ink/25 peer-focus-visible:ring-2 peer-focus-visible:ring-ink peer-focus-visible:ring-offset-2 peer-focus-visible:ring-offset-paper peer-checked:bg-ink peer-checked:text-paper">The Club</span></label>
+          <label class="cursor-pointer"><input type="radio" name="topic" class="peer sr-only"><span class="block px-4 py-2 rounded-full border border-ink/25 peer-focus-visible:ring-2 peer-focus-visible:ring-ink peer-focus-visible:ring-offset-2 peer-focus-visible:ring-offset-paper peer-checked:bg-deepvolt peer-checked:text-paper peer-checked:border-deepvolt">Cowork</span></label>
+          <label class="cursor-pointer"><input type="radio" name="topic" class="peer sr-only"><span class="block px-4 py-2 rounded-full border border-ink/25 peer-focus-visible:ring-2 peer-focus-visible:ring-ink peer-focus-visible:ring-offset-2 peer-focus-visible:ring-offset-paper peer-checked:bg-rust peer-checked:text-paper peer-checked:border-rust">Booking a show</span></label>
+          <label class="cursor-pointer"><input type="radio" name="topic" class="peer sr-only"><span class="block px-4 py-2 rounded-full border border-ink/25 peer-focus-visible:ring-2 peer-focus-visible:ring-ink peer-focus-visible:ring-offset-2 peer-focus-visible:ring-offset-paper peer-checked:bg-ink peer-checked:text-paper">Something else</span></label>
         </div>
       </fieldset>
       <label class="grid gap-1.5 text-sm">Message<textarea rows="5" required class="rounded-lg border border-ink/25 bg-paper px-4 py-3 focus:outline-none focus:ring-2 focus:ring-ember"></textarea></label>
-      <button class="justify-self-start bg-ember text-paper px-6 py-3 rounded-full hover:bg-ink transition">Send message</button>
+      <button class="justify-self-start bg-rust text-paper px-6 py-3 rounded-full hover:bg-ink transition">Send message</button>
       <p data-form-note class="hidden mt-3 text-sm font-mono" role="status"></p>
     </form>
   </div>

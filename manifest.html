@@ -30,6 +30,8 @@
       --color-ink: #3A2E26;
       --color-night: #1C1714;
       --color-volt: #4F7A8A;
+      --color-rust: #8F4C1E;      /* ember, darkened for text and buttons on light backgrounds */
+      --color-deepvolt: #3A6070;  /* volt, darkened for text and buttons on light backgrounds */
       --font-display: "Instrument Serif", Georgia, serif;
       --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
       --font-mono: "IBM Plex Mono", ui-monospace, monospace;
@@ -45,17 +47,17 @@
     <a href="index.html" class="flex items-center gap-2.5 group" aria-label="The 20 Watt Club, home">
       <img src="assets/logo/logo-mark.png" alt="" class="h-11 w-auto -mt-3 flicker" width="40" height="60">
       <span class="leading-none">
-        <span class="block font-mono text-[10px] tracking-[.3em] text-ember">THE</span>
+        <span class="block font-mono text-[10px] tracking-[.3em] text-rust">THE</span>
         <span class="block font-display text-2xl">20 Watt Club</span>
       </span>
     </a>
     <nav class="hidden md:flex items-center gap-7 text-[15px]" aria-label="Main">
-          <a data-nav="home" href="index.html" class="link-u hover:text-ember transition-colors">Home</a>
-          <a data-nav="manifest" href="manifest.html" class="link-u hover:text-ember transition-colors">Manifest</a>
-          <a data-nav="cowork" href="cowork.html" class="link-u hover:text-ember transition-colors">Cowork HQ</a>
-          <a data-nav="nightclub" href="nightclub.html" class="link-u hover:text-ember transition-colors">Nightclub</a>
-          <a data-nav="about" href="about.html" class="link-u hover:text-ember transition-colors">About</a>
-          <a data-nav="links" href="links.html" class="link-u hover:text-ember transition-colors">Links</a>
+          <a data-nav="home" href="index.html" class="link-u hover:text-rust transition-colors">Home</a>
+          <a data-nav="manifest" href="manifest.html" class="link-u hover:text-rust transition-colors">Manifest</a>
+          <a data-nav="cowork" href="cowork.html" class="link-u hover:text-rust transition-colors">Cowork HQ</a>
+          <a data-nav="nightclub" href="nightclub.html" class="link-u hover:text-rust transition-colors">Nightclub</a>
+          <a data-nav="about" href="about.html" class="link-u hover:text-rust transition-colors">About</a>
+          <a data-nav="links" href="links.html" class="link-u hover:text-rust transition-colors">Links</a>
     </nav>
     <button type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-2 -mr-2" aria-label="Menu">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
@@ -77,8 +79,8 @@
 <section class="grain border-b border-ink/10">
   <div class="mx-auto max-w-6xl px-4 sm:px-6 py-20 md:py-28 grid md:grid-cols-[1fr_auto] gap-10 items-end">
     <div>
-      <p class="font-mono text-xs tracking-[.3em] uppercase text-ember">The manifest &middot; Version 1.0</p>
-      <h1 class="mt-5 font-display text-6xl md:text-8xl leading-[.95] tracking-tight">We hold these truths<br>to be <em class="text-ember">roughly 20 watts.</em></h1>
+      <p class="font-mono text-xs tracking-[.3em] uppercase text-rust">The manifest &middot; Version 1.0</p>
+      <h1 class="mt-5 font-display text-6xl md:text-8xl leading-[.95] tracking-tight">We hold these truths<br>to be <em class="text-rust">roughly 20 watts.</em></h1>
       <p class="mt-8 max-w-2xl text-xl text-ink/80">The 20 Watt Club is a loose organization of people who think the human mind deserves a little celebration. These are the ideas we keep coming back to. They are not rules. They are a light to read by.</p>
     </div>
     <img src="assets/logo/logo-mark.png" alt="" class="hidden md:block w-40 sway flicker" width="600" height="900">
@@ -89,70 +91,70 @@
   <div class="mx-auto max-w-4xl px-4 sm:px-6">
     <ol class="list-none">
       <li class="grid grid-cols-[4.5rem_1fr] md:grid-cols-[7rem_1fr] gap-4 py-10 border-t border-ink/15">
-        <span class="font-display text-6xl md:text-7xl leading-none text-ember">01</span>
+        <span class="font-display text-6xl md:text-7xl leading-none text-rust">01</span>
         <div>
           <h3 class="font-display text-3xl md:text-4xl leading-tight">The mind is the main event.</h3>
           <p class="mt-3 text-lg text-ink/80 max-w-2xl">Eighty-six billion neurons, a few trillion connections, and a power draw you could run off a dim bulb. Nothing else we know of does so much with so little. We begin every conversation from that sense of awe.</p>
         </div>
       </li>
       <li class="grid grid-cols-[4.5rem_1fr] md:grid-cols-[7rem_1fr] gap-4 py-10 border-t border-ink/15">
-        <span class="font-display text-6xl md:text-7xl leading-none text-ember">02</span>
+        <span class="font-display text-6xl md:text-7xl leading-none text-rust">02</span>
         <div>
           <h3 class="font-display text-3xl md:text-4xl leading-tight">Attention is the scarcest thing we own.</h3>
           <p class="mt-3 text-lg text-ink/80 max-w-2xl">Everything wants a piece of it. We spend ours on purpose: on people in the room, on a page that deserves a second read, on one problem at a time.</p>
         </div>
       </li>
       <li class="grid grid-cols-[4.5rem_1fr] md:grid-cols-[7rem_1fr] gap-4 py-10 border-t border-ink/15">
-        <span class="font-display text-6xl md:text-7xl leading-none text-ember">03</span>
+        <span class="font-display text-6xl md:text-7xl leading-none text-rust">03</span>
         <div>
           <h3 class="font-display text-3xl md:text-4xl leading-tight">Brains have bodies.</h3>
           <p class="mt-3 text-lg text-ink/80 max-w-2xl">Thinking happens in the gut, the hands, the lungs and the feet as much as behind the eyes. We walk, eat well, sleep enough and occasionally dance badly, because a mind is only as good as the animal carrying it.</p>
         </div>
       </li>
       <li class="grid grid-cols-[4.5rem_1fr] md:grid-cols-[7rem_1fr] gap-4 py-10 border-t border-ink/15">
-        <span class="font-display text-6xl md:text-7xl leading-none text-ember">04</span>
+        <span class="font-display text-6xl md:text-7xl leading-none text-rust">04</span>
         <div>
           <h3 class="font-display text-3xl md:text-4xl leading-tight">Slow is a feature.</h3>
           <p class="mt-3 text-lg text-ink/80 max-w-2xl">Insight keeps its own schedule. We make room for boredom, for wandering, for the idea that only shows up on the third cup of coffee. Not every hour has to be optimized.</p>
         </div>
       </li>
       <li class="grid grid-cols-[4.5rem_1fr] md:grid-cols-[7rem_1fr] gap-4 py-10 border-t border-ink/15">
-        <span class="font-display text-6xl md:text-7xl leading-none text-ember">05</span>
+        <span class="font-display text-6xl md:text-7xl leading-none text-rust">05</span>
         <div>
           <h3 class="font-display text-3xl md:text-4xl leading-tight">Wonder is a discipline.</h3>
           <p class="mt-3 text-lg text-ink/80 max-w-2xl">Curiosity is not a mood that strikes the lucky. It is a practice: asking one more question, staying with the strange thing, admitting we don't know yet.</p>
         </div>
       </li>
       <li class="grid grid-cols-[4.5rem_1fr] md:grid-cols-[7rem_1fr] gap-4 py-10 border-t border-ink/15">
-        <span class="font-display text-6xl md:text-7xl leading-none text-ember">06</span>
+        <span class="font-display text-6xl md:text-7xl leading-none text-rust">06</span>
         <div>
           <h3 class="font-display text-3xl md:text-4xl leading-tight">Argue like you might be wrong.</h3>
           <p class="mt-3 text-lg text-ink/80 max-w-2xl">Good minds sharpen each other. We disagree openly, in good faith and in person, and we try to leave every argument knowing a little more than when it started.</p>
         </div>
       </li>
       <li class="grid grid-cols-[4.5rem_1fr] md:grid-cols-[7rem_1fr] gap-4 py-10 border-t border-ink/15">
-        <span class="font-display text-6xl md:text-7xl leading-none text-ember">07</span>
+        <span class="font-display text-6xl md:text-7xl leading-none text-rust">07</span>
         <div>
           <h3 class="font-display text-3xl md:text-4xl leading-tight">Make things with your hands.</h3>
           <p class="mt-3 text-lg text-ink/80 max-w-2xl">Write it down on paper. Build the shelf. Learn the chord. Making is thinking you can hold, and it keeps a mind honest about what it actually knows.</p>
         </div>
       </li>
       <li class="grid grid-cols-[4.5rem_1fr] md:grid-cols-[7rem_1fr] gap-4 py-10 border-t border-ink/15">
-        <span class="font-display text-6xl md:text-7xl leading-none text-ember">08</span>
+        <span class="font-display text-6xl md:text-7xl leading-none text-rust">08</span>
         <div>
           <h3 class="font-display text-3xl md:text-4xl leading-tight">Tools serve minds, not the other way around.</h3>
           <p class="mt-3 text-lg text-ink/80 max-w-2xl">We love good tools, from pencils to processors. We just won't hand them the steering wheel. Use the machine; don't become it.</p>
         </div>
       </li>
       <li class="grid grid-cols-[4.5rem_1fr] md:grid-cols-[7rem_1fr] gap-4 py-10 border-t border-ink/15">
-        <span class="font-display text-6xl md:text-7xl leading-none text-ember">09</span>
+        <span class="font-display text-6xl md:text-7xl leading-none text-rust">09</span>
         <div>
           <h3 class="font-display text-3xl md:text-4xl leading-tight">Noise is nourishment.</h3>
           <p class="mt-3 text-lg text-ink/80 max-w-2xl">A loud room full of people hearing the same song at the same moment is one of the oldest technologies for connecting minds. We keep the amps on for a reason.</p>
         </div>
       </li>
       <li class="grid grid-cols-[4.5rem_1fr] md:grid-cols-[7rem_1fr] gap-4 py-10 border-t border-ink/15">
-        <span class="font-display text-6xl md:text-7xl leading-none text-ember">10</span>
+        <span class="font-display text-6xl md:text-7xl leading-none text-rust">10</span>
         <div>
           <h3 class="font-display text-3xl md:text-4xl leading-tight">Leave the light on.</h3>
           <p class="mt-3 text-lg text-ink/80 max-w-2xl">Share what you learn. Make space for the next person through the door. A club is only a bulb if somebody keeps it burning.</p>

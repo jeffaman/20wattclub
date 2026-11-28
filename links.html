@@ -30,6 +30,8 @@
       --color-ink: #3A2E26;
       --color-night: #1C1714;
       --color-volt: #4F7A8A;
+      --color-rust: #8F4C1E;      /* ember, darkened for text and buttons on light backgrounds */
+      --color-deepvolt: #3A6070;  /* volt, darkened for text and buttons on light backgrounds */
       --font-display: "Instrument Serif", Georgia, serif;
       --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
       --font-mono: "IBM Plex Mono", ui-monospace, monospace;
@@ -45,17 +47,17 @@
     <a href="index.html" class="flex items-center gap-2.5 group" aria-label="The 20 Watt Club, home">
       <img src="assets/logo/logo-mark.png" alt="" class="h-11 w-auto -mt-3 flicker" width="40" height="60">
       <span class="leading-none">
-        <span class="block font-mono text-[10px] tracking-[.3em] text-ember">THE</span>
+        <span class="block font-mono text-[10px] tracking-[.3em] text-rust">THE</span>
         <span class="block font-display text-2xl">20 Watt Club</span>
       </span>
     </a>
     <nav class="hidden md:flex items-center gap-7 text-[15px]" aria-label="Main">
-          <a data-nav="home" href="index.html" class="link-u hover:text-ember transition-colors">Home</a>
-          <a data-nav="manifest" href="manifest.html" class="link-u hover:text-ember transition-colors">Manifest</a>
-          <a data-nav="cowork" href="cowork.html" class="link-u hover:text-ember transition-colors">Cowork HQ</a>
-          <a data-nav="nightclub" href="nightclub.html" class="link-u hover:text-ember transition-colors">Nightclub</a>
-          <a data-nav="about" href="about.html" class="link-u hover:text-ember transition-colors">About</a>
-          <a data-nav="links" href="links.html" class="link-u hover:text-ember transition-colors">Links</a>
+          <a data-nav="home" href="index.html" class="link-u hover:text-rust transition-colors">Home</a>
+          <a data-nav="manifest" href="manifest.html" class="link-u hover:text-rust transition-colors">Manifest</a>
+          <a data-nav="cowork" href="cowork.html" class="link-u hover:text-rust transition-colors">Cowork HQ</a>
+          <a data-nav="nightclub" href="nightclub.html" class="link-u hover:text-rust transition-colors">Nightclub</a>
+          <a data-nav="about" href="about.html" class="link-u hover:text-rust transition-colors">About</a>
+          <a data-nav="links" href="links.html" class="link-u hover:text-rust transition-colors">Links</a>
     </nav>
     <button type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-2 -mr-2" aria-label="Menu">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
@@ -98,57 +100,57 @@
 <section class="grain py-20">
   <div class="mx-auto max-w-5xl px-4 sm:px-6 grid gap-16">
     <div>
-      <div id="reading" class="scroll-mt-20"><p class="font-mono text-xs tracking-[.3em] uppercase text-ember">The reading list &middot; the mind</p><h2 class="mt-2 font-display text-3xl md:text-4xl">Books about the 20-watt machine</h2></div>
+      <div id="reading" class="scroll-mt-20"><p class="font-mono text-xs tracking-[.3em] uppercase text-rust">The reading list &middot; the mind</p><h2 class="mt-2 font-display text-3xl md:text-4xl">Books about the 20-watt machine</h2></div>
       <div class="mt-8 grid md:grid-cols-2 gap-4">
         <a href="https://bookshop.org/search?keywords=Being+You+Anil+Seth" rel="noopener" class="group flex gap-4 items-start p-5 rounded-2xl bg-paper border border-ink/15 hover:border-ember hover:shadow-lg transition">
           <span class="shrink-0 w-10 h-14 rounded-sm bg-ink/90 text-paper font-display text-xl grid place-items-center group-hover:bg-ember transition">B</span>
-          <span><span class="block font-display text-xl leading-tight">Being You</span><span class="block text-sm text-ember">Anil Seth</span><span class="block mt-1 text-sm text-ink/70">A new science of consciousness, and why your reality is a controlled hallucination.</span></span>
+          <span><span class="block font-display text-xl leading-tight">Being You</span><span class="block text-sm text-rust">Anil Seth</span><span class="block mt-1 text-sm text-ink/70">A new science of consciousness, and why your reality is a controlled hallucination.</span></span>
         </a>
         <a href="https://bookshop.org/search?keywords=The+Man+Who+Mistook+His+Wife+for+a+Hat+Oliver+Sacks" rel="noopener" class="group flex gap-4 items-start p-5 rounded-2xl bg-paper border border-ink/15 hover:border-ember hover:shadow-lg transition">
           <span class="shrink-0 w-10 h-14 rounded-sm bg-ink/90 text-paper font-display text-xl grid place-items-center group-hover:bg-ember transition">T</span>
-          <span><span class="block font-display text-xl leading-tight">The Man Who Mistook His Wife for a Hat</span><span class="block text-sm text-ember">Oliver Sacks</span><span class="block mt-1 text-sm text-ink/70">Clinical tales that made neurology feel like literature.</span></span>
+          <span><span class="block font-display text-xl leading-tight">The Man Who Mistook His Wife for a Hat</span><span class="block text-sm text-rust">Oliver Sacks</span><span class="block mt-1 text-sm text-ink/70">Clinical tales that made neurology feel like literature.</span></span>
         </a>
         <a href="https://bookshop.org/search?keywords=Descartes%27+Error+Antonio+Damasio" rel="noopener" class="group flex gap-4 items-start p-5 rounded-2xl bg-paper border border-ink/15 hover:border-ember hover:shadow-lg transition">
           <span class="shrink-0 w-10 h-14 rounded-sm bg-ink/90 text-paper font-display text-xl grid place-items-center group-hover:bg-ember transition">D</span>
-          <span><span class="block font-display text-xl leading-tight">Descartes' Error</span><span class="block text-sm text-ember">Antonio Damasio</span><span class="block mt-1 text-sm text-ink/70">Emotion, reason and the brain, and why they were never separate.</span></span>
+          <span><span class="block font-display text-xl leading-tight">Descartes' Error</span><span class="block text-sm text-rust">Antonio Damasio</span><span class="block mt-1 text-sm text-ink/70">Emotion, reason and the brain, and why they were never separate.</span></span>
         </a>
         <a href="https://bookshop.org/search?keywords=The+Master+and+His+Emissary+Iain+McGilchrist" rel="noopener" class="group flex gap-4 items-start p-5 rounded-2xl bg-paper border border-ink/15 hover:border-ember hover:shadow-lg transition">
           <span class="shrink-0 w-10 h-14 rounded-sm bg-ink/90 text-paper font-display text-xl grid place-items-center group-hover:bg-ember transition">T</span>
-          <span><span class="block font-display text-xl leading-tight">The Master and His Emissary</span><span class="block text-sm text-ember">Iain McGilchrist</span><span class="block mt-1 text-sm text-ink/70">The divided brain and the making of the Western world.</span></span>
+          <span><span class="block font-display text-xl leading-tight">The Master and His Emissary</span><span class="block text-sm text-rust">Iain McGilchrist</span><span class="block mt-1 text-sm text-ink/70">The divided brain and the making of the Western world.</span></span>
         </a>
         <a href="https://bookshop.org/search?keywords=How+Emotions+Are+Made+Lisa+Feldman+Barrett" rel="noopener" class="group flex gap-4 items-start p-5 rounded-2xl bg-paper border border-ink/15 hover:border-ember hover:shadow-lg transition">
           <span class="shrink-0 w-10 h-14 rounded-sm bg-ink/90 text-paper font-display text-xl grid place-items-center group-hover:bg-ember transition">H</span>
-          <span><span class="block font-display text-xl leading-tight">How Emotions Are Made</span><span class="block text-sm text-ember">Lisa Feldman Barrett</span><span class="block mt-1 text-sm text-ink/70">The brain as a prediction machine that builds feelings.</span></span>
+          <span><span class="block font-display text-xl leading-tight">How Emotions Are Made</span><span class="block text-sm text-rust">Lisa Feldman Barrett</span><span class="block mt-1 text-sm text-ink/70">The brain as a prediction machine that builds feelings.</span></span>
         </a>
-        <a href="https://bookshop.org/search?keywords=G%26ouml%3Bdel%2C+Escher%2C+Bach+Douglas+Hofstadter" rel="noopener" class="group flex gap-4 items-start p-5 rounded-2xl bg-paper border border-ink/15 hover:border-ember hover:shadow-lg transition">
+        <a href="https://bookshop.org/search?keywords=G%C3%B6del%2C+Escher%2C+Bach+Douglas+Hofstadter" rel="noopener" class="group flex gap-4 items-start p-5 rounded-2xl bg-paper border border-ink/15 hover:border-ember hover:shadow-lg transition">
           <span class="shrink-0 w-10 h-14 rounded-sm bg-ink/90 text-paper font-display text-xl grid place-items-center group-hover:bg-ember transition">G</span>
-          <span><span class="block font-display text-xl leading-tight">G&ouml;del, Escher, Bach</span><span class="block text-sm text-ember">Douglas Hofstadter</span><span class="block mt-1 text-sm text-ink/70">Strange loops, self-reference and how minds might arise.</span></span>
+          <span><span class="block font-display text-xl leading-tight">G&ouml;del, Escher, Bach</span><span class="block text-sm text-rust">Douglas Hofstadter</span><span class="block mt-1 text-sm text-ink/70">Strange loops, self-reference and how minds might arise.</span></span>
         </a>
       </div>
     </div>
     <div>
-      <div id="humanistic" class="scroll-mt-20"><p class="font-mono text-xs tracking-[.3em] uppercase text-ember">The reading list &middot; being human</p><h2 class="mt-2 font-display text-3xl md:text-4xl">Humanistic reads</h2></div>
+      <div id="humanistic" class="scroll-mt-20"><p class="font-mono text-xs tracking-[.3em] uppercase text-rust">The reading list &middot; being human</p><h2 class="mt-2 font-display text-3xl md:text-4xl">Humanistic reads</h2></div>
       <div class="mt-8 grid md:grid-cols-2 gap-4">
         <a href="https://bookshop.org/search?keywords=Man%27s+Search+for+Meaning+Viktor+Frankl" rel="noopener" class="group flex gap-4 items-start p-5 rounded-2xl bg-paper border border-ink/15 hover:border-ember hover:shadow-lg transition">
           <span class="shrink-0 w-10 h-14 rounded-sm bg-ink/90 text-paper font-display text-xl grid place-items-center group-hover:bg-ember transition">M</span>
-          <span><span class="block font-display text-xl leading-tight">Man's Search for Meaning</span><span class="block text-sm text-ember">Viktor Frankl</span><span class="block mt-1 text-sm text-ink/70">Meaning as the thing a mind can't live without.</span></span>
+          <span><span class="block font-display text-xl leading-tight">Man's Search for Meaning</span><span class="block text-sm text-rust">Viktor Frankl</span><span class="block mt-1 text-sm text-ink/70">Meaning as the thing a mind can't live without.</span></span>
         </a>
         <a href="https://bookshop.org/search?keywords=Braiding+Sweetgrass+Robin+Wall+Kimmerer" rel="noopener" class="group flex gap-4 items-start p-5 rounded-2xl bg-paper border border-ink/15 hover:border-ember hover:shadow-lg transition">
           <span class="shrink-0 w-10 h-14 rounded-sm bg-ink/90 text-paper font-display text-xl grid place-items-center group-hover:bg-ember transition">B</span>
-          <span><span class="block font-display text-xl leading-tight">Braiding Sweetgrass</span><span class="block text-sm text-ember">Robin Wall Kimmerer</span><span class="block mt-1 text-sm text-ink/70">Science, reciprocity and the wisdom of plants.</span></span>
+          <span><span class="block font-display text-xl leading-tight">Braiding Sweetgrass</span><span class="block text-sm text-rust">Robin Wall Kimmerer</span><span class="block mt-1 text-sm text-ink/70">Science, reciprocity and the wisdom of plants.</span></span>
         </a>
         <a href="https://bookshop.org/search?keywords=An+Immense+World+Ed+Yong" rel="noopener" class="group flex gap-4 items-start p-5 rounded-2xl bg-paper border border-ink/15 hover:border-ember hover:shadow-lg transition">
           <span class="shrink-0 w-10 h-14 rounded-sm bg-ink/90 text-paper font-display text-xl grid place-items-center group-hover:bg-ember transition">A</span>
-          <span><span class="block font-display text-xl leading-tight">An Immense World</span><span class="block text-sm text-ember">Ed Yong</span><span class="block mt-1 text-sm text-ink/70">How animal senses reveal the hidden realms around us.</span></span>
+          <span><span class="block font-display text-xl leading-tight">An Immense World</span><span class="block text-sm text-rust">Ed Yong</span><span class="block mt-1 text-sm text-ink/70">How animal senses reveal the hidden realms around us.</span></span>
         </a>
         <a href="https://bookshop.org/search?keywords=The+Art+of+Loving+Erich+Fromm" rel="noopener" class="group flex gap-4 items-start p-5 rounded-2xl bg-paper border border-ink/15 hover:border-ember hover:shadow-lg transition">
           <span class="shrink-0 w-10 h-14 rounded-sm bg-ink/90 text-paper font-display text-xl grid place-items-center group-hover:bg-ember transition">T</span>
-          <span><span class="block font-display text-xl leading-tight">The Art of Loving</span><span class="block text-sm text-ember">Erich Fromm</span><span class="block mt-1 text-sm text-ink/70">Love as a practice and a skill, not a feeling that happens to you.</span></span>
+          <span><span class="block font-display text-xl leading-tight">The Art of Loving</span><span class="block text-sm text-rust">Erich Fromm</span><span class="block mt-1 text-sm text-ink/70">Love as a practice and a skill, not a feeling that happens to you.</span></span>
         </a>
       </div>
     </div>
     <div>
-      <div id="essays" class="scroll-mt-20"><p class="font-mono text-xs tracking-[.3em] uppercase text-ember">Essays &amp; journals</p><h2 class="mt-2 font-display text-3xl md:text-4xl">For the long afternoon</h2></div>
+      <div id="essays" class="scroll-mt-20"><p class="font-mono text-xs tracking-[.3em] uppercase text-rust">Essays &amp; journals</p><h2 class="mt-2 font-display text-3xl md:text-4xl">For the long afternoon</h2></div>
       <div class="mt-8 grid md:grid-cols-3 gap-4">
 <a href="https://aeon.co" rel="noopener" class="flex justify-between gap-4 items-center p-5 rounded-2xl bg-sand hover:bg-tan transition"><span><span class="block font-display text-xl">Aeon</span><span class="block text-sm text-ink/70">Long essays on philosophy, science, psychology and culture.</span></span><span aria-hidden="true">&nearr;</span></a>
 <a href="https://www.themarginalian.org" rel="noopener" class="flex justify-between gap-4 items-center p-5 rounded-2xl bg-sand hover:bg-tan transition"><span><span class="block font-display text-xl">The Marginalian</span><span class="block text-sm text-ink/70">Maria Popova on art, science, poetry and meaning.</span></span><span aria-hidden="true">&nearr;</span></a>
@@ -184,16 +186,16 @@
 <section id="members" class="py-20 scroll-mt-16">
   <div class="mx-auto max-w-5xl px-4 sm:px-6">
     <div class="flex flex-wrap items-end justify-between gap-4">
-      <div id="members-h" class="scroll-mt-20"><p class="font-mono text-xs tracking-[.3em] uppercase text-ember">Members</p><h2 class="mt-2 font-display text-3xl md:text-4xl">People and companies in the club</h2></div>
-      <a href="about.html#contact" class="font-mono text-xs tracking-widest uppercase link-u text-ember">Want to be listed? &rarr;</a>
+      <div id="members-h" class="scroll-mt-20"><p class="font-mono text-xs tracking-[.3em] uppercase text-rust">Members</p><h2 class="mt-2 font-display text-3xl md:text-4xl">People and companies in the club</h2></div>
+      <a href="about.html#contact" class="font-mono text-xs tracking-widest uppercase link-u text-rust">Want to be listed? &rarr;</a>
     </div>
     <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
         <div class="flex items-center gap-4 p-4 rounded-2xl bg-paper border border-ink/15">
-          <span class="shrink-0 w-14 h-14 rounded-full bg-ember text-paper font-mono font-medium grid place-items-center">LL</span>
+          <span class="shrink-0 w-14 h-14 rounded-full bg-rust text-paper font-mono font-medium grid place-items-center">LL</span>
           <span><span class="block font-display text-xl leading-tight">Lumen &amp; Loom</span><span class="block text-sm text-ink/70">Design studio</span></span>
         </div>
         <div class="flex items-center gap-4 p-4 rounded-2xl bg-paper border border-ink/15">
-          <span class="shrink-0 w-14 h-14 rounded-full bg-volt text-paper font-mono font-medium grid place-items-center">AO</span>
+          <span class="shrink-0 w-14 h-14 rounded-full bg-deepvolt text-paper font-mono font-medium grid place-items-center">AO</span>
           <span><span class="block font-display text-xl leading-tight">Dr. Ada Okafor</span><span class="block text-sm text-ink/70">Cognitive scientist</span></span>
         </div>
         <div class="flex items-center gap-4 p-4 rounded-2xl bg-paper border border-ink/15">
@@ -201,15 +203,15 @@
           <span><span class="block font-display text-xl leading-tight">Quiet Engine Press</span><span class="block text-sm text-ink/70">Small-batch publisher</span></span>
         </div>
         <div class="flex items-center gap-4 p-4 rounded-2xl bg-paper border border-ink/15">
-          <span class="shrink-0 w-14 h-14 rounded-full bg-glow text-paper font-mono font-medium grid place-items-center">FC</span>
+          <span class="shrink-0 w-14 h-14 rounded-full bg-ink text-paper font-mono font-medium grid place-items-center">FC</span>
           <span><span class="block font-display text-xl leading-tight">Fieldnote Coffee</span><span class="block text-sm text-ink/70">Roaster and HQ coffee supplier</span></span>
         </div>
         <div class="flex items-center gap-4 p-4 rounded-2xl bg-paper border border-ink/15">
-          <span class="shrink-0 w-14 h-14 rounded-full bg-ember text-paper font-mono font-medium grid place-items-center">MV</span>
+          <span class="shrink-0 w-14 h-14 rounded-full bg-rust text-paper font-mono font-medium grid place-items-center">MV</span>
           <span><span class="block font-display text-xl leading-tight">Marisol Vega</span><span class="block text-sm text-ink/70">Songwriter, plays Open Circuit nights</span></span>
         </div>
         <div class="flex items-center gap-4 p-4 rounded-2xl bg-paper border border-ink/15">
-          <span class="shrink-0 w-14 h-14 rounded-full bg-volt text-paper font-mono font-medium grid place-items-center">NL</span>
+          <span class="shrink-0 w-14 h-14 rounded-full bg-deepvolt text-paper font-mono font-medium grid place-items-center">NL</span>
           <span><span class="block font-display text-xl leading-tight">Northbound Labs</span><span class="block text-sm text-ink/70">Neurotech ethics consultancy</span></span>
         </div>
     </div>

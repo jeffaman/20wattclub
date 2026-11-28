@@ -87,6 +87,7 @@ body { background: var(--paper); color: var(--ink); -webkit-font-smoothing: anti
 /* Ticker */
 @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 .ticker-track { display: flex; width: max-content; animation: ticker 38s linear infinite; }
+.ticker:hover .ticker-track, .ticker.is-paused .ticker-track { animation-play-state: paused; }
 
 /* Flyers */
 .flyer { transition: transform .25s ease, box-shadow .25s ease; box-shadow: 0 10px 24px -12px rgba(28,23,20,.6); }
@@ -97,6 +98,7 @@ body { background: var(--paper); color: var(--ink); -webkit-font-smoothing: anti
 .link-u:hover { background-size: 100% 1px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .sway, .ticker-track { animation: none; }
+  html { scroll-behavior: auto; }
+  .sway, .ticker-track, .animate-pulse { animation: none; }
   .flicker.is-dim { opacity: 1; filter: none; }
 }
