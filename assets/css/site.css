@@ -74,7 +74,7 @@ body { background: var(--paper); color: var(--ink); -webkit-font-smoothing: anti
 .torn-bottom::after { bottom: -17px; transform: scaleY(-1); }
 
 /* Hanging bulb sway */
-@keyframes sway { 0%,100% { transform: rotate(1.6deg); } 50% { transform: rotate(-1.6deg); } }
+@keyframes sway { 0%,100% { transform: rotate(4deg); } 50% { transform: rotate(-4deg); } }
 .sway { transform-origin: 50% 0; animation: sway 7s ease-in-out infinite; }
 
 /* Incandescent flicker (JS toggles .is-dim at random) */
