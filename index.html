@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The 20 Watt Club: twenty watts, one mind</title>
+  <meta name="description" content="A loose organization celebrating the organic human mind, with a cowork headquarters by day and a small rock club by night.">
+  <meta property="og:title" content="The 20 Watt Club: twenty watts, one mind">
+  <meta property="og:description" content="A loose organization celebrating the organic human mind, with a cowork headquarters by day and a small rock club by night.">
+  <meta property="og:image" content="https://20wattclub.com/assets/og-image.png">
+  <meta property="og:url" content="https://20wattclub.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1C1714">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/favicon-180.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+  <!-- Tailwind (Play CDN, no build step). Brand tokens live in the @theme block below. -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-paper: #F4EFE6;
+      --color-sand: #EDE3D1;
+      --color-tan: #D8C3A5;
+      --color-ember: #C9773C;
+      --color-glow: #E0954F;
+      --color-ink: #3A2E26;
+      --color-night: #1C1714;
+      --color-volt: #4F7A8A;
+      --color-rust: #8F4C1E;      /* ember, darkened for text and buttons on light backgrounds */
+      --color-deepvolt: #3A6070;  /* volt, darkened for text and buttons on light backgrounds */
+      --font-display: "Instrument Serif", Georgia, serif;
+      --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+      --font-club: "Anton", Impact, sans-serif;
+    }
+  </style>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="home" class="font-sans bg-paper text-ink">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 bg-night text-paper px-4 py-2 rounded">Skip to content</a>
+<header class="sticky top-0 z-40 bg-paper/90 backdrop-blur border-b border-ink/10">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 h-16 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2.5 group" aria-label="The 20 Watt Club, home">
+      <img src="assets/logo/logo-mark.png" alt="" class="h-11 w-auto -mt-3 flicker" width="40" height="60">
+      <span class="leading-none">
+        <span class="block font-mono text-[10px] tracking-[.3em] text-rust">THE</span>
+        <span class="block font-display text-2xl">20 Watt Club</span>
+      </span>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-[15px]" aria-label="Main">
+          <a data-nav="home" href="index.html" class="link-u hover:text-rust transition-colors">Home</a>
+          <a data-nav="manifest" href="manifest.html" class="link-u hover:text-rust transition-colors">Manifest</a>
+          <a data-nav="cowork" href="cowork.html" class="link-u hover:text-rust transition-colors">Cowork HQ</a>
+          <a data-nav="nightclub" href="nightclub.html" class="link-u hover:text-rust transition-colors">Nightclub</a>
+          <a data-nav="about" href="about.html" class="link-u hover:text-rust transition-colors">About</a>
+          <a data-nav="links" href="links.html" class="link-u hover:text-rust transition-colors">Links</a>
+    </nav>
+    <button type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-2 -mr-2" aria-label="Menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    </button>
+  </div>
+  <div id="mobile-menu" data-nav-menu class="hidden md:hidden border-t border-ink/10 bg-paper">
+    <nav class="px-4 pb-4 text-lg" aria-label="Mobile">
+        <a data-nav="home" href="index.html" class="block py-3 border-b border-ink/10">Home</a>
+        <a data-nav="manifest" href="manifest.html" class="block py-3 border-b border-ink/10">Manifest</a>
+        <a data-nav="cowork" href="cowork.html" class="block py-3 border-b border-ink/10">Cowork HQ</a>
+        <a data-nav="nightclub" href="nightclub.html" class="block py-3 border-b border-ink/10">Nightclub</a>
+        <a data-nav="about" href="about.html" class="block py-3 border-b border-ink/10">About</a>
+        <a data-nav="links" href="links.html" class="block py-3 border-b border-ink/10">Links</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<!-- HERO: gritty, irreverent textured background -->
+<section class="grit overflow-hidden">
+  <p aria-hidden="true" class="pointer-events-none select-none absolute -left-6 bottom-[-4rem] font-club text-[18rem] md:text-[24rem] leading-none text-ink/[.06] -rotate-6">20W</p>
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 pt-10 pb-20 md:pt-0 md:pb-28 grid md:grid-cols-[1.25fr_1fr] gap-6 items-center">
+    <div class="relative order-2 md:order-1 md:pt-24">
+      <span class="tape top-16 -left-8 rotate-[-8deg] hidden md:block"></span>
+      <p class="font-mono text-xs tracking-[.3em] uppercase text-ink/80">Est. 2026 &middot; A society for the organic mind</p>
+      <h1 class="mt-5 font-display text-6xl sm:text-7xl lg:text-8xl leading-[.92] tracking-tight">
+        Twenty watts.<br><em class="text-rust">One mind.</em>
+      </h1>
+      <p class="mt-6 max-w-lg text-lg text-ink/85">The human brain runs on about 20 watts, roughly a dim lightbulb. We think that's the most remarkable fact in the world, so we built a club around it: ideas by day, desks by daylight, and loud guitars after dark.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="manifest.html" class="inline-flex items-center gap-2 bg-ink text-paper px-5 py-3 rounded-full hover:bg-night transition">Read the manifest <span aria-hidden="true">&rarr;</span></a>
+        <a href="nightclub.html" class="inline-flex items-center gap-2 border-2 border-ink px-5 py-3 rounded-full hover:bg-ink hover:text-paper transition">See who's playing</a>
+      </div>
+      <div class="mt-10 stamp font-mono text-xs tracking-[.2em] text-rust uppercase">Organic &middot; Mostly harmless</div>
+    </div>
+    <div class="relative order-1 md:order-2 flex justify-center">
+      <img src="assets/logo/logo-mark.png" alt="A bare incandescent bulb hanging from a cord, with a glowing brain for a filament" class="sway flicker w-56 sm:w-72 md:w-[22rem] h-auto drop-shadow-[0_30px_40px_rgba(201,119,60,.35)]" width="600" height="900">
+      <p class="absolute right-0 bottom-6 md:bottom-16 font-mono text-[11px] leading-relaxed text-ink/70 rotate-3 bg-paper/70 px-2 py-1 hidden sm:block">fig. 1: one (1) mind,<br>approx. 20W, soft white</p>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker relative bg-night text-paper font-club uppercase text-xl tracking-wider overflow-hidden" data-ticker>
+  <div class="ticker-track py-3 pr-14" aria-hidden="true"><span class="px-6">20 watts</span><span class="text-glow">&#9679;</span><span class="px-6">less than your fridge light</span><span class="text-glow">&#9679;</span><span class="px-6">more than enough</span><span class="text-glow">&#9679;</span><span class="px-6">86 billion neurons</span><span class="text-glow">&#9679;</span><span class="px-6">no batteries required</span><span class="text-glow">&#9679;</span><span class="px-6">think loud</span><span class="text-glow">&#9679;</span><span class="px-6">play louder</span><span class="text-glow">&#9679;</span><span class="px-6">20 watts</span><span class="text-glow">&#9679;</span><span class="px-6">less than your fridge light</span><span class="text-glow">&#9679;</span><span class="px-6">more than enough</span><span class="text-glow">&#9679;</span><span class="px-6">86 billion neurons</span><span class="text-glow">&#9679;</span><span class="px-6">no batteries required</span><span class="text-glow">&#9679;</span><span class="px-6">think loud</span><span class="text-glow">&#9679;</span><span class="px-6">play louder</span><span class="text-glow">&#9679;</span></div>
+  <button type="button" data-ticker-toggle aria-pressed="false" aria-label="Pause scrolling banner" class="absolute right-0 inset-y-0 w-12 grid place-items-center bg-night border-l border-paper/20 text-paper hover:text-glow focus-visible:outline-2 focus-visible:outline-glow focus-visible:-outline-offset-4">
+    <svg data-icon-pause width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12"/><rect x="9.5" y="2" width="3.5" height="12"/></svg>
+    <svg data-icon-play class="hidden" width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2l10 6-10 6z"/></svg>
+  </button>
+</div>
+
+<!-- THREE DOORWAYS -->
+<section class="grain py-20 md:py-28">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="max-w-2xl">
+      <p class="font-mono text-xs tracking-[.3em] uppercase text-rust">Three doors, one building</p>
+      <h2 class="mt-4 font-display text-4xl md:text-5xl leading-tight">Come for the ideas. Stay for the desk. Leave with ringing ears.</h2>
+    </div>
+    <div class="mt-12 grid md:grid-cols-3 gap-6">
+      <a href="manifest.html" class="group block bg-paper border border-ink/15 rounded-2xl p-7 hover:-translate-y-1 hover:shadow-xl transition">
+        <p class="font-mono text-xs tracking-[.25em] text-rust">01 &middot; THE CLUB</p>
+        <h3 class="mt-4 font-display text-3xl">A society for the mind</h3>
+        <p class="mt-3 text-ink/80">Talks, reading circles and long conversations about attention, memory, wonder and what it means to think with a body.</p>
+        <p class="mt-6 text-rust font-medium">Read the manifest <span class="inline-block group-hover:translate-x-1 transition">&rarr;</span></p>
+      </a>
+      <a href="cowork.html" class="group block bg-sand border border-ink/15 rounded-2xl p-7 hover:-translate-y-1 hover:shadow-xl transition">
+        <p class="font-mono text-xs tracking-[.25em] text-deepvolt">02 &middot; HQ</p>
+        <h3 class="mt-4 font-display text-3xl">Cowork by daylight</h3>
+        <p class="mt-3 text-ink/80">Long tables, quiet booths, good coffee and warm light. A workspace designed for focused human brains.</p>
+        <p class="mt-6 text-deepvolt font-medium">Tour the space <span class="inline-block group-hover:translate-x-1 transition">&rarr;</span></p>
+      </a>
+      <a href="nightclub.html" class="group relative block bg-night text-paper rounded-2xl p-7 overflow-hidden hover:-translate-y-1 hover:shadow-xl transition">
+        <div class="halftone absolute -right-6 -top-6 w-48 h-48 text-glow/40"></div>
+        <p class="relative font-mono text-xs tracking-[.25em] text-glow">03 &middot; NIGHT</p>
+        <h3 class="relative mt-4 font-club text-4xl uppercase tracking-wide glow-text">Loud after dark</h3>
+        <p class="relative mt-3 text-paper/80">When the desks clear, the amps come out. A small rock room for local bands and touring weirdos.</p>
+        <p class="relative mt-6 text-glow font-medium">Upcoming shows <span class="inline-block group-hover:translate-x-1 transition">&rarr;</span></p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- UPCOMING SHOWS -->
+<section class="bg-tan/60 torn-top py-20 md:py-24">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <p class="font-mono text-xs tracking-[.3em] uppercase text-rust">On the bill</p>
+        <h2 class="mt-3 font-club uppercase text-5xl md:text-6xl tracking-wide">Upcoming shows</h2>
+      </div>
+      <a href="nightclub.html#shows" class="font-mono text-sm tracking-widest uppercase link-u">Full calendar &rarr;</a>
+    </div>
+    <div class="mt-12 grid sm:grid-cols-3 gap-8 md:gap-10">
+        <a href="nightclub.html#shows" class="block">
+          <img src="assets/img/flyer-1.jpg" alt="Gig flyer: The Synapse Fires, Fri, Dec 12" class="flyer w-full aspect-[3/4] object-cover" style="transform: rotate(-2deg)" loading="lazy" width="600" height="800">
+          <p class="mt-4 font-club text-2xl uppercase tracking-wide">The Synapse Fires</p>
+          <p class="font-mono text-xs tracking-widest text-ink/70 uppercase">Fri, Dec 12 &middot; doors 8pm</p>
+        </a>
+        <a href="nightclub.html#shows" class="block">
+          <img src="assets/img/flyer-2.jpg" alt="Gig flyer: Glial Static, Sat, Dec 13" class="flyer w-full aspect-[3/4] object-cover" style="transform: rotate(1.5deg)" loading="lazy" width="600" height="800">
+          <p class="mt-4 font-club text-2xl uppercase tracking-wide">Glial Static</p>
+          <p class="font-mono text-xs tracking-widest text-ink/70 uppercase">Sat, Dec 13 &middot; doors 8pm</p>
+        </a>
+        <a href="nightclub.html#shows" class="block">
+          <img src="assets/img/flyer-3.jpg" alt="Gig flyer: Cortex &amp; the Wires, Thu, Dec 18" class="flyer w-full aspect-[3/4] object-cover" style="transform: rotate(-1deg)" loading="lazy" width="600" height="800">
+          <p class="mt-4 font-club text-2xl uppercase tracking-wide">Cortex &amp; the Wires</p>
+          <p class="font-mono text-xs tracking-widest text-ink/70 uppercase">Thu, Dec 18 &middot; doors 8pm</p>
+        </a>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFEST TEASER -->
+<section class="py-20 md:py-28">
+  <div class="mx-auto max-w-4xl px-4 sm:px-6 text-center">
+    <p class="font-mono text-xs tracking-[.3em] uppercase text-rust">From the manifest</p>
+    <blockquote class="mt-6 font-display text-4xl md:text-6xl leading-[1.08]">&ldquo;The most sophisticated object in the known universe runs on the power of a <em class="text-rust">dim bulb</em>. Act accordingly.&rdquo;</blockquote>
+    <a href="manifest.html" class="mt-10 inline-flex items-center gap-2 font-mono text-sm tracking-widest uppercase text-rust link-u">Read all ten tenets &rarr;</a>
+  </div>
+</section>
+
+<!-- NEWSLETTER (mock) -->
+<section class="pb-24">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="relative bg-ink text-paper rounded-3xl px-6 py-12 md:px-14 md:py-14 overflow-hidden grid md:grid-cols-2 gap-8 items-center">
+      <div class="halftone absolute -left-10 -bottom-10 w-72 h-72 text-glow/25"></div>
+      <div class="relative">
+        <p class="font-mono text-xs tracking-[.3em] uppercase text-glow">The Filament</p>
+        <h2 class="mt-3 font-display text-4xl md:text-5xl">A monthly letter, low wattage, high signal.</h2>
+        <p class="mt-3 text-paper/75">Talks, shows, new members and one good idea about the mind. No spam, no algorithms.</p>
+      </div>
+      <form class="relative" data-mock="Thanks! You're on the (pretend) list. Sign-ups aren't connected yet.">
+        <label for="nl-email" class="sr-only">Email address</label>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <input id="nl-email" type="email" required placeholder="you@yourmind.com" class="flex-1 rounded-full bg-paper text-ink px-5 py-3 placeholder:text-ink/50 focus:outline-none focus:ring-2 focus:ring-glow">
+          <button class="rounded-full bg-glow text-night font-medium px-6 py-3 hover:bg-ember transition">Subscribe</button>
+        </div>
+        <p data-form-note class="hidden mt-3 text-sm font-mono" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="bg-night text-tan">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 py-14 grid gap-10 md:grid-cols-[1.3fr_1fr_1fr]">
+    <div>
+      <img src="assets/logo/logo-lockup-dark.png" alt="The 20 Watt Club" class="h-20 w-auto" width="217" height="100">
+      <p class="mt-4 max-w-sm text-sm text-tan/80">A loose organization for the human mind, with a headquarters that works by day and plays loud by night.</p>
+    </div>
+    <div class="text-sm">
+      <p class="font-mono text-xs tracking-[.25em] text-glow mb-3">VISIT</p>
+      <p>HQ location: exploring options</p>
+      <p class="text-tan/70">Cowork: Mon to Fri, 8am to 6pm</p>
+      <p class="text-tan/70">Club: Thu to Sat, doors 8pm</p>
+    </div>
+    <div class="text-sm">
+      <p class="font-mono text-xs tracking-[.25em] text-glow mb-3">PAGES</p>
+      <p class="flex flex-wrap gap-x-4 gap-y-1.5"><a href="index.html" class="link-u">Home</a> <a href="manifest.html" class="link-u">Manifest</a> <a href="cowork.html" class="link-u">Cowork HQ</a> <a href="nightclub.html" class="link-u">Nightclub</a> <a href="about.html" class="link-u">About</a> <a href="links.html" class="link-u">Links</a></p>
+      <p class="mt-4 flex gap-4"><a class="link-u" href="https://instagram.com/20wattclub" rel="noopener">Instagram</a><a class="link-u" href="https://x.com/20wattclub" rel="noopener">X</a></p>
+    </div>
+  </div>
+  <div class="border-t border-tan/15">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 py-5 flex flex-col sm:flex-row gap-2 justify-between text-xs font-mono text-tan/60">
+      <p>&copy; <span data-year>2026</span> The 20 Watt Club &middot; 20wattclub.com</p>
+      <p>Running on roughly 20 watts.</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

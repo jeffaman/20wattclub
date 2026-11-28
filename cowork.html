@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cowork HQ | The 20 Watt Club</title>
+  <meta name="description" content="A calm, warm coworking space for writers, designers, researchers and makers. Membership, amenities and tours.">
+  <meta property="og:title" content="Cowork HQ | The 20 Watt Club">
+  <meta property="og:description" content="A calm, warm coworking space for writers, designers, researchers and makers. Membership, amenities and tours.">
+  <meta property="og:image" content="https://20wattclub.com/assets/og-image.png">
+  <meta property="og:url" content="https://20wattclub.com/cowork.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1C1714">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/favicon-180.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+  <!-- Tailwind (Play CDN, no build step). Brand tokens live in the @theme block below. -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-paper: #F4EFE6;
+      --color-sand: #EDE3D1;
+      --color-tan: #D8C3A5;
+      --color-ember: #C9773C;
+      --color-glow: #E0954F;
+      --color-ink: #3A2E26;
+      --color-night: #1C1714;
+      --color-volt: #4F7A8A;
+      --color-rust: #8F4C1E;      /* ember, darkened for text and buttons on light backgrounds */
+      --color-deepvolt: #3A6070;  /* volt, darkened for text and buttons on light backgrounds */
+      --font-display: "Instrument Serif", Georgia, serif;
+      --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+      --font-club: "Anton", Impact, sans-serif;
+    }
+  </style>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body data-page="cowork" class="font-sans bg-paper text-ink">
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 bg-night text-paper px-4 py-2 rounded">Skip to content</a>
+<header class="sticky top-0 z-40 bg-paper/90 backdrop-blur border-b border-ink/10">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 h-16 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2.5 group" aria-label="The 20 Watt Club, home">
+      <img src="assets/logo/logo-mark.png" alt="" class="h-11 w-auto -mt-3 flicker" width="40" height="60">
+      <span class="leading-none">
+        <span class="block font-mono text-[10px] tracking-[.3em] text-rust">THE</span>
+        <span class="block font-display text-2xl">20 Watt Club</span>
+      </span>
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-[15px]" aria-label="Main">
+          <a data-nav="home" href="index.html" class="link-u hover:text-rust transition-colors">Home</a>
+          <a data-nav="manifest" href="manifest.html" class="link-u hover:text-rust transition-colors">Manifest</a>
+          <a data-nav="cowork" href="cowork.html" class="link-u hover:text-rust transition-colors">Cowork HQ</a>
+          <a data-nav="nightclub" href="nightclub.html" class="link-u hover:text-rust transition-colors">Nightclub</a>
+          <a data-nav="about" href="about.html" class="link-u hover:text-rust transition-colors">About</a>
+          <a data-nav="links" href="links.html" class="link-u hover:text-rust transition-colors">Links</a>
+    </nav>
+    <button type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-2 -mr-2" aria-label="Menu">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    </button>
+  </div>
+  <div id="mobile-menu" data-nav-menu class="hidden md:hidden border-t border-ink/10 bg-paper">
+    <nav class="px-4 pb-4 text-lg" aria-label="Mobile">
+        <a data-nav="home" href="index.html" class="block py-3 border-b border-ink/10">Home</a>
+        <a data-nav="manifest" href="manifest.html" class="block py-3 border-b border-ink/10">Manifest</a>
+        <a data-nav="cowork" href="cowork.html" class="block py-3 border-b border-ink/10">Cowork HQ</a>
+        <a data-nav="nightclub" href="nightclub.html" class="block py-3 border-b border-ink/10">Nightclub</a>
+        <a data-nav="about" href="about.html" class="block py-3 border-b border-ink/10">About</a>
+        <a data-nav="links" href="links.html" class="block py-3 border-b border-ink/10">Links</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="grain bg-sand/60 overflow-hidden">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <p class="font-mono text-xs tracking-[.3em] uppercase text-deepvolt">Cowork HQ</p>
+      <h1 class="mt-5 font-display text-6xl md:text-7xl leading-[.95] tracking-tight">A workspace built for <em class="text-rust">human brains.</em></h1>
+      <p class="mt-6 text-lg text-ink/80 max-w-lg">Our headquarters is a calm, warm, slightly analog coworking space for writers, designers, researchers, makers and anyone who does their best thinking away from home. By night, the back room turns into a rock club. By morning, we've swept up.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#tour" class="bg-ink text-paper px-5 py-3 rounded-full hover:bg-night transition">Book a tour</a>
+        <a href="#pricing" class="border-2 border-ink px-5 py-3 rounded-full hover:bg-ink hover:text-paper transition">See membership</a>
+      </div>
+      <p class="mt-8 inline-flex items-center gap-2 font-mono text-xs tracking-widest uppercase text-deepvolt"><span class="w-2 h-2 rounded-full bg-deepvolt animate-pulse"></span> Location: exploring options. Join the list for first dibs.</p>
+    </div>
+    <img src="assets/img/cowork-tables.jpg" alt="Illustration of a long work table under three hanging bulbs, with laptops, a mug and a plant" class="w-full rounded-3xl shadow-2xl shadow-ink/20" width="1200" height="900">
+  </div>
+</section>
+
+<section class="py-20 md:py-24">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <p class="font-mono text-xs tracking-[.3em] uppercase text-rust">What's inside</p>
+    <h2 class="mt-3 font-display text-4xl md:text-5xl max-w-2xl">Everything you need to think, nothing that hums.</h2>
+    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10">
+      <div class="border-t-2 border-ink pt-5">
+        <h3 class="font-display text-2xl">Warm, low-glare light</h3>
+        <p class="mt-2 text-ink/75">Incandescent-toned lighting and big windows. No buzzing fluorescent tubes, ever.</p>
+      </div>
+      <div class="border-t-2 border-ink pt-5">
+        <h3 class="font-display text-2xl">Quiet booths</h3>
+        <p class="mt-2 text-ink/75">Soundproofed phone and focus booths you can book by the hour.</p>
+      </div>
+      <div class="border-t-2 border-ink pt-5">
+        <h3 class="font-display text-2xl">Long tables + fixed desks</h3>
+        <p class="mt-2 text-ink/75">Shared tables for the social, dedicated desks for the settled.</p>
+      </div>
+      <div class="border-t-2 border-ink pt-5">
+        <h3 class="font-display text-2xl">Fast, boring Wi-Fi</h3>
+        <p class="mt-2 text-ink/75">Gigabit fiber with a wired backup. Boring is the goal.</p>
+      </div>
+      <div class="border-t-2 border-ink pt-5">
+        <h3 class="font-display text-2xl">Kitchen + good coffee</h3>
+        <p class="mt-2 text-ink/75">Local roaster on tap, tea for the calm, snacks for the brain.</p>
+      </div>
+      <div class="border-t-2 border-ink pt-5">
+        <h3 class="font-display text-2xl">Talks + reading circles</h3>
+        <p class="mt-2 text-ink/75">Members get first seats at Club talks and the monthly reading circle.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pb-20">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 grid grid-cols-2 md:grid-cols-4 gap-4">
+    <img src="assets/img/cowork-window.jpg" alt="Illustration of a tall arched window with an armchair and plant" class="col-span-2 row-span-2 w-full h-full object-cover rounded-2xl" loading="lazy" width="1200" height="900">
+    <img src="assets/img/cowork-booth.jpg" alt="Illustration of a quiet phone booth lit by one bulb" class="w-full h-full object-cover rounded-2xl" loading="lazy" width="1200" height="900">
+    <img src="assets/img/cowork-coffee.jpg" alt="Illustration of a steaming coffee cup" class="w-full h-full object-cover rounded-2xl" loading="lazy" width="1200" height="900">
+    <div class="col-span-2 rounded-2xl bg-deepvolt text-paper p-7 flex flex-col justify-between">
+      <p class="font-mono text-xs tracking-[.25em] uppercase text-paper/80">Hours (planned)</p>
+      <dl class="mt-4 grid grid-cols-2 gap-y-2 text-lg">
+        <dt>Mon to Fri</dt><dd class="text-right">8am to 6pm</dd>
+        <dt>Saturday</dt><dd class="text-right">10am to 4pm</dd>
+        <dt>Dedicated members</dt><dd class="text-right">24/7</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="grain bg-tan/50 py-20 md:py-24 scroll-mt-16">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <p class="font-mono text-xs tracking-[.3em] uppercase text-rust">Membership</p>
+        <h2 class="mt-3 font-display text-4xl md:text-5xl">Pick your wattage.</h2>
+      </div>
+      <p class="font-mono text-xs tracking-widest uppercase text-ink/60">Placeholder pricing &middot; final rates TBA</p>
+    </div>
+    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="relative rounded-2xl p-7 bg-paper border border-ink/15">
+        
+        <h3 class="font-mono text-xs tracking-[.25em] uppercase">Day Pass</h3>
+        <p class="mt-4 font-display text-5xl">$25</p>
+        <p class="text-sm text-ink/60">per day</p>
+        <ul class="mt-6 space-y-2 text-[15px]"><li class="flex gap-2"><span class="text-glow">&#9679;</span>Any open seat at the long tables</li><li class="flex gap-2"><span class="text-glow">&#9679;</span>Coffee, tea and Wi-Fi</li><li class="flex gap-2"><span class="text-glow">&#9679;</span>One hour of booth time</li></ul>
+      </div>
+      <div class="relative rounded-2xl p-7 bg-ink text-paper ring-4 ring-glow/40">
+        <span class="absolute -top-3 right-6 bg-glow text-night font-mono text-[11px] tracking-widest uppercase px-3 py-1 rounded-full">Most popular</span>
+        <h3 class="font-mono text-xs tracking-[.25em] uppercase">Flex</h3>
+        <p class="mt-4 font-display text-5xl">$175</p>
+        <p class="text-sm text-paper/70">per month</p>
+        <ul class="mt-6 space-y-2 text-[15px]"><li class="flex gap-2"><span class="text-glow">&#9679;</span>Any open seat, any weekday</li><li class="flex gap-2"><span class="text-glow">&#9679;</span>Five booth hours a month</li><li class="flex gap-2"><span class="text-glow">&#9679;</span>Member pricing on shows</li><li class="flex gap-2"><span class="text-glow">&#9679;</span>Reading circle access</li></ul>
+      </div>
+      <div class="relative rounded-2xl p-7 bg-paper border border-ink/15">
+        
+        <h3 class="font-mono text-xs tracking-[.25em] uppercase">Dedicated</h3>
+        <p class="mt-4 font-display text-5xl">$325</p>
+        <p class="text-sm text-ink/60">per month</p>
+        <ul class="mt-6 space-y-2 text-[15px]"><li class="flex gap-2"><span class="text-glow">&#9679;</span>Your own desk and locker</li><li class="flex gap-2"><span class="text-glow">&#9679;</span>24/7 key-card access</li><li class="flex gap-2"><span class="text-glow">&#9679;</span>Ten booth hours a month</li><li class="flex gap-2"><span class="text-glow">&#9679;</span>Mail handling</li></ul>
+      </div>
+      <div class="relative rounded-2xl p-7 bg-paper border border-ink/15">
+        
+        <h3 class="font-mono text-xs tracking-[.25em] uppercase">Team Studio</h3>
+        <p class="mt-4 font-display text-5xl">Let's talk</p>
+        <p class="text-sm text-ink/60">2 to 6 people</p>
+        <ul class="mt-6 space-y-2 text-[15px]"><li class="flex gap-2"><span class="text-glow">&#9679;</span>Private room with a door</li><li class="flex gap-2"><span class="text-glow">&#9679;</span>Meeting room credits</li><li class="flex gap-2"><span class="text-glow">&#9679;</span>Logo on the members wall</li><li class="flex gap-2"><span class="text-glow">&#9679;</span>Everything in Dedicated</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tour" class="py-20 md:py-24 scroll-mt-16">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 grid md:grid-cols-2 gap-12">
+    <div>
+      <p class="font-mono text-xs tracking-[.3em] uppercase text-deepvolt">Book a tour</p>
+      <h2 class="mt-3 font-display text-4xl md:text-5xl">Come see the light.</h2>
+      <p class="mt-4 text-lg text-ink/80 max-w-md">We're still choosing the building. Tell us what you need and we'll invite you to a preview as soon as the doors exist.</p>
+    </div>
+    <form data-mock="Thanks! Tour requests aren't connected yet, but this is where they'll land." class="grid gap-4">
+      <div class="grid sm:grid-cols-2 gap-4">
+        <label class="grid gap-1.5 text-sm">Name<input required class="rounded-lg border border-ink/25 bg-paper px-4 py-3 focus:outline-none focus:ring-2 focus:ring-volt"></label>
+        <label class="grid gap-1.5 text-sm">Email<input type="email" required class="rounded-lg border border-ink/25 bg-paper px-4 py-3 focus:outline-none focus:ring-2 focus:ring-volt"></label>
+      </div>
+      <label class="grid gap-1.5 text-sm">Interested in
+        <select class="rounded-lg border border-ink/25 bg-paper px-4 py-3 focus:outline-none focus:ring-2 focus:ring-volt">
+          <option>Day passes</option><option>Flex membership</option><option>Dedicated desk</option><option>Team studio</option>
+        </select>
+      </label>
+      <label class="grid gap-1.5 text-sm">Anything else?<textarea rows="4" class="rounded-lg border border-ink/25 bg-paper px-4 py-3 focus:outline-none focus:ring-2 focus:ring-volt"></textarea></label>
+      <button class="justify-self-start bg-deepvolt text-paper px-6 py-3 rounded-full hover:bg-ink transition">Request a tour</button>
+      <p data-form-note class="hidden mt-3 text-sm font-mono" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+<footer class="bg-night text-tan">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 py-14 grid gap-10 md:grid-cols-[1.3fr_1fr_1fr]">
+    <div>
+      <img src="assets/logo/logo-lockup-dark.png" alt="The 20 Watt Club" class="h-20 w-auto" width="217" height="100">
+      <p class="mt-4 max-w-sm text-sm text-tan/80">A loose organization for the human mind, with a headquarters that works by day and plays loud by night.</p>
+    </div>
+    <div class="text-sm">
+      <p class="font-mono text-xs tracking-[.25em] text-glow mb-3">VISIT</p>
+      <p>HQ location: exploring options</p>
+      <p class="text-tan/70">Cowork: Mon to Fri, 8am to 6pm</p>
+      <p class="text-tan/70">Club: Thu to Sat, doors 8pm</p>
+    </div>
+    <div class="text-sm">
+      <p class="font-mono text-xs tracking-[.25em] text-glow mb-3">PAGES</p>
+      <p class="flex flex-wrap gap-x-4 gap-y-1.5"><a href="index.html" class="link-u">Home</a> <a href="manifest.html" class="link-u">Manifest</a> <a href="cowork.html" class="link-u">Cowork HQ</a> <a href="nightclub.html" class="link-u">Nightclub</a> <a href="about.html" class="link-u">About</a> <a href="links.html" class="link-u">Links</a></p>
+      <p class="mt-4 flex gap-4"><a class="link-u" href="https://instagram.com/20wattclub" rel="noopener">Instagram</a><a class="link-u" href="https://x.com/20wattclub" rel="noopener">X</a></p>
+    </div>
+  </div>
+  <div class="border-t border-tan/15">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 py-5 flex flex-col sm:flex-row gap-2 justify-between text-xs font-mono text-tan/60">
+      <p>&copy; <span data-year>2026</span> The 20 Watt Club &middot; 20wattclub.com</p>
+      <p>Running on roughly 20 watts.</p>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+/* The 20 Watt Club: hand-written CSS for things Tailwind utilities don't cover.
+   Tailwind itself loads from the CDN in each page's <head>. */
+
+:root {
+  --paper: #F4EFE6;
+  --sand: #EDE3D1;
+  --tan: #D8C3A5;
+  --ember: #C9773C;
+  --glow: #E0954F;
+  --ink: #3A2E26;
+  --night: #1C1714;
+  --volt: #4F7A8A;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--paper); color: var(--ink); -webkit-font-smoothing: antialiased; }
+::selection { background: var(--glow); color: var(--night); }
+
+/* Paper grain for calm pages */
+.grain { position: relative; isolation: isolate; }
+.grain::after {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-image: url("../img/grain.png"); opacity: .55;
+}
+
+/* Gritty, irreverent home background: grit + halftone + scuffed paper */
+.grit {
+  position: relative; isolation: isolate;
+  background-color: var(--tan);
+  background-image:
+    radial-gradient(circle at 78% 22%, rgba(255, 197, 110, .55), transparent 42%),
+    radial-gradient(rgba(58, 46, 38, .16) 1.1px, transparent 1.3px),
+    linear-gradient(180deg, #DCC8AB 0%, #D3BB98 100%);
+  background-size: auto, 9px 9px, auto;
+}
+.grit::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-image: url("../img/grit.png"), url("../img/grain.png");
+  mix-blend-mode: multiply; opacity: .9;
+}
+
+/* Halftone fade used as a decorative block */
+.halftone {
+  background-image: radial-gradient(currentColor 1.2px, transparent 1.5px);
+  background-size: 8px 8px;
+  -webkit-mask-image: linear-gradient(135deg, #000 10%, transparent 75%);
+          mask-image: linear-gradient(135deg, #000 10%, transparent 75%);
+}
+
+/* Masking-tape strip */
+.tape {
+  position: absolute; width: 110px; height: 28px;
+  background: rgba(237, 227, 209, .78);
+  box-shadow: 0 1px 2px rgba(0,0,0,.15);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0 3px, #000 3px calc(100% - 3px), transparent 0);
+          mask-image: linear-gradient(90deg, transparent 0 3px, #000 3px calc(100% - 3px), transparent 0);
+}
+
+/* Rubber-stamp label */
+.stamp {
+  display: inline-block; white-space: nowrap; border: 2px solid currentColor; border-radius: 4px;
+  padding: .35rem .7rem; transform: rotate(-6deg);
+  mix-blend-mode: multiply; opacity: .85;
+}
+
+/* Torn edge between sections (nightclub accents) */
+.torn-top, .torn-bottom { position: relative; }
+.torn-top::before, .torn-bottom::after {
+  content: ""; position: absolute; left: 0; right: 0; height: 18px; background: inherit;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 18' preserveAspectRatio='none'%3E%3Cpath d='M0 18 L0 9 L6 12 L11 6 L18 11 L24 4 L31 10 L37 7 L44 13 L50 5 L57 9 L63 3 L70 11 L76 6 L83 12 L89 4 L96 10 L102 6 L109 12 L115 5 L120 9 L120 18Z'/%3E%3C/svg%3E") 0 0 / 240px 18px repeat-x;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 18' preserveAspectRatio='none'%3E%3Cpath d='M0 18 L0 9 L6 12 L11 6 L18 11 L24 4 L31 10 L37 7 L44 13 L50 5 L57 9 L63 3 L70 11 L76 6 L83 12 L89 4 L96 10 L102 6 L109 12 L115 5 L120 9 L120 18Z'/%3E%3C/svg%3E") 0 0 / 240px 18px repeat-x;
+}
+.torn-top::before { top: -17px; }
+.torn-bottom::after { bottom: -17px; transform: scaleY(-1); }
+
+/* Hanging bulb sway */
+@keyframes sway { 0%,100% { transform: rotate(1.6deg); } 50% { transform: rotate(-1.6deg); } }
+.sway { transform-origin: 50% 0; animation: sway 7s ease-in-out infinite; }
+
+/* Incandescent flicker (JS toggles .is-dim at random) */
+.flicker { transition: opacity .06s linear, filter .06s linear; }
+.flicker.is-dim { opacity: .55; filter: saturate(.6) brightness(.85); }
+
+/* Glow text for the club */
+.glow-text { text-shadow: 0 0 18px rgba(224, 149, 79, .55), 0 0 2px rgba(255, 197, 110, .8); }
+
+/* Ticker */
+@keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.ticker-track { display: flex; width: max-content; animation: ticker 38s linear infinite; }
+.ticker:hover .ticker-track, .ticker.is-paused .ticker-track { animation-play-state: paused; }
+
+/* Flyers */
+.flyer { transition: transform .25s ease, box-shadow .25s ease; box-shadow: 0 10px 24px -12px rgba(28,23,20,.6); }
+.flyer:hover { transform: rotate(0deg) translateY(-4px) !important; box-shadow: 0 18px 30px -14px rgba(28,23,20,.7); }
+
+/* Underline link */
+.link-u { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .25s; }
+.link-u:hover { background-size: 100% 1px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .sway, .ticker-track, .animate-pulse { animation: none; }
+  .flicker.is-dim { opacity: 1; filter: none; }
+}
