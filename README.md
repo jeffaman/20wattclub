@@ -15,7 +15,9 @@ Upload everything in this folder (except `docs/`) to the domain's web root over 
 | `assets/css/site.css` | Brand tokens and hand-written effects (grit texture, tape, torn edges, flicker) |
 | `assets/js/main.js` | Mobile nav, active link, bulb flicker, mock form handling |
 | `assets/logo/` | SVG masters + PNG exports (mark, lockup, light and dark). `build_logo.py` re-exports them (needs `cairosvg` and the fonts) |
-| `assets/img/` | Generated imagery: gig flyers, cowork/building illustrations (`src/` holds their SVG sources), textures |
+| `assets/img/` | Generated imagery: gig flyers, cowork/building illustrations (`src/` holds their SVG sources), home-page gear shots (`src/gear/`), textures |
+
+The home page uses a dark club theme (`theme-club`, `grunge`, `concrete` in `site.css`; extra tokens `coal`, `bone`, `amp`). Other pages keep the light paper look.
 
 Brand colors live in two places: the `@theme` block in each page's `<head>` (Tailwind) and `:root` in `site.css`. Keep them in sync.
 
