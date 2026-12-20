@@ -130,7 +130,7 @@ body { background: var(--paper); color: var(--ink); -webkit-font-smoothing: anti
 .hero-photo { animation: push 14s ease-out both; transform-origin: 60% 35%; }
 
 /* Ticker as a strip of hazard tape, slightly crooked */
-.ticker-tape { transform: rotate(-1.4deg); margin-left: -2%; margin-right: -2%; box-shadow: 0 10px 30px -10px rgba(0,0,0,.8); }
+.ticker-tape { transform: rotate(-1.4deg); box-shadow: 0 10px 30px -10px rgba(0,0,0,.8); }
 
 /* Gear shots: contact-sheet frame with a caption bar */
 .shot { position: relative; overflow: hidden; background: #000; box-shadow: 0 24px 40px -24px rgba(0,0,0,.9); }
