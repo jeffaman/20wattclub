@@ -10,6 +10,9 @@
   --ink: #3A2E26;
   --night: #1C1714;
   --volt: #4F7A8A;
+  --coal: #0E0C0B;   /* dark club theme (home) */
+  --bone: #EDE5D6;
+  --amp: #E0412B;    /* pilot-light red, decorative and large type only */
 }
 
 html { scroll-behavior: smooth; }
@@ -97,8 +100,53 @@ body { background: var(--paper); color: var(--ink); -webkit-font-smoothing: anti
 .link-u { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .25s; }
 .link-u:hover { background-size: 100% 1px; }
 
+/* ---------- Dark club theme (home page) ---------- */
+.theme-club { background: var(--coal); color: var(--bone); }
+.theme-club [data-nav][aria-current="page"] { color: var(--glow); }
+.theme-club .stamp { mix-blend-mode: normal; }
+
+/* Light scratches, dust and stains over dark surfaces. Content above it needs `relative z-10`. */
+.grunge { position: relative; isolation: isolate; }
+.grunge::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background-image: url("../img/grunge-light.png"); background-size: 800px 800px;
+  mix-blend-mode: screen; opacity: .22;
+}
+.grunge-strong::after { opacity: .34; }
+.hero-grunge::after { opacity: .13; }
+
+/* Scuffed black-painted concrete for dark sections */
+.concrete {
+  background-color: #141110;
+  background-image:
+    radial-gradient(ellipse at 20% 0%, rgba(224, 149, 79, .10), transparent 55%),
+    radial-gradient(ellipse at 85% 100%, rgba(224, 65, 43, .08), transparent 50%),
+    radial-gradient(rgba(237, 229, 214, .035) 1px, transparent 1.2px);
+  background-size: auto, auto, 5px 5px;
+}
+
+/* Hero photo: slow push-in, like a camera creeping toward the amp */
+@keyframes push { from { transform: scale(1.06); } to { transform: scale(1); } }
+.hero-photo { animation: push 14s ease-out both; transform-origin: 60% 35%; }
+
+/* Ticker as a strip of hazard tape, slightly crooked */
+.ticker-tape { transform: rotate(-1.4deg); margin-left: -2%; margin-right: -2%; box-shadow: 0 10px 30px -10px rgba(0,0,0,.8); }
+
+/* Gear shots: contact-sheet frame with a caption bar */
+.shot { position: relative; overflow: hidden; background: #000; box-shadow: 0 24px 40px -24px rgba(0,0,0,.9); }
+.shot img { transition: transform .6s ease, filter .6s ease; filter: saturate(.85) contrast(1.05); }
+.shot:hover img { transform: scale(1.04); filter: saturate(1) contrast(1.08); }
+
+/* Flyers pinned on a dark wall */
+.theme-club .flyer { box-shadow: 0 16px 30px -12px rgba(0,0,0,.95); }
+
+/* Red pilot light pulse */
+@keyframes pilot { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
+.pilot { animation: pilot 2.6s ease-in-out infinite; box-shadow: 0 0 10px 2px rgba(224, 65, 43, .7); }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .sway, .ticker-track, .animate-pulse { animation: none; }
+  .sway, .ticker-track, .animate-pulse, .hero-photo, .pilot { animation: none; }
+  .shot:hover img { transform: none; }
   .flicker.is-dim { opacity: 1; filter: none; }
 }
